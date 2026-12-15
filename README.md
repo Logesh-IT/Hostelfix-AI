@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 
 
 # HostelFix AI
@@ -10,18 +9,16 @@
 
 =======
 # Hostelfix-AI
-<<<<<<< HEAD
+
 # HostelFix AI
 ### An NLP-Based Intelligent Hostel Maintenance Complaint Classification and Prioritization System
->>>>>>> origin/main
-**M.Tech AI/ML Mini-Project & Production Application**
 
 
 ---
 
 
 ## 1. Project Abstract
-<<<<<<< HEAD
+
 
 
 In institutional student residential hostels, hundreds of maintenance grievances are filed weekly regarding water outages, electrical breakdowns, Wi-Fi failures, plumbing bursts, and sanitation issues. Traditional hostel grievance workflows rely on manual paper logbooks or static portals where administrators manually read, categorize, determine priority, and route issues to technicians—leading to triage bottlenecks and delays on critical emergencies.
@@ -54,13 +51,13 @@ In institutional student residential hostels, hundreds of maintenance grievances
 
 
 ### Pipeline Architecture
-<<<<<<< HEAD
+
 
 
 - **Text Preprocessing:** Lowercasing, contraction normalization, domain punctuation stripping, and filtered stopword removal that preserves critical negation terms (_no, not, without, cannot_) and urgency keywords.
 =======
 - **Text Preprocessing:** Lowercasing, contraction normalization, domain punctuation stripping, and filtered stopword removal that preserves critical negation terms (*no, not, without, cannot*) and urgency keywords.
->>>>>>> origin/main
+
 - **Feature Extraction:** Sublinear TF-IDF vectorization with $(1, 2)$ unigram and bigram n-grams.
 - **Model Training:** 5-Fold Stratified Cross-Validation on training partition (256 samples), evaluated on held-out unseen test split (64 samples).
 
@@ -177,12 +174,11 @@ HostelFix-AI/
 
 
 ### Running the Full Application
-<<<<<<< HEAD
+
 
 
 =======
->>>>>>> origin/main
-```bash
+
 # Install dependencies
 npm install
 
@@ -193,21 +189,20 @@ npm run dev
 
 
 ### Running Machine Learning Training & Evaluation
-<<<<<<< HEAD
+
 
 
 =======
->>>>>>> origin/main
-```bash
+
 python3 ml_training/evaluate.py
 ```
 
 
 ### Running Automated Test Suite
-<<<<<<< HEAD
 
 
-```bash
+
+
 pytest tests/
 ```
 
@@ -218,16 +213,13 @@ pytest tests/
 # Hostelfix-AI
 
 
-> > > > > > > origin/main
-=======
-```bash
+
 pytest tests/
 ```
 All 10 test cases pass verifying text preprocessing, safety rule triggers, and model predictions.
 =======
 # Hostelfix-AI
->>>>>>> origin/main
->>>>>>> origin/main
+
 
 
 
