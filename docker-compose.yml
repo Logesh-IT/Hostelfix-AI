@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  db:
+    image: mysql:8.0
+    container_name: hostelfix_mysql
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpassword
+      MYSQL_DATABASE: hostelfix_db
+      MYSQL_USER: hostelfix_user
+      MYSQL_PASSWORD: hostelfix_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    container_name: hostelfix_api
+    restart: always
+    depends_on:
+      - db
+    environment:
+      - DATABASE_URL=mysql+pymysql://hostelfix_user:hostelfix_password@db:3306/hostelfix_db
+      - SECRET_KEY=supersecretkeyformtechproject
+    ports:
+      - "8000:8000"
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: hostelfix_web
+    restart: always
+    ports:
+      - "3000:3000"
+
+volumes:
+  mysql_data:

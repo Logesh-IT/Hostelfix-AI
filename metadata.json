@@ -1,0 +1,6 @@
+{
+  "name": "HostelFix AI - Intelligent Hostel Maintenance System",
+  "description": "An NLP-based intelligent hostel maintenance complaint classification, priority prediction, and workflow management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

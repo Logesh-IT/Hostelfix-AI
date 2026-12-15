@@ -1,0 +1,6 @@
+complaint_id,complaint_text,category,priority,affected_area,date,labelled_by,department,resolution_status
+HF-1001,"No water supply in 2nd floor bathroom since 6 AM",Water Supply,High,Block A - 2nd Floor,2026-03-01,admin_warden,Water Maintenance,resolved
+HF-1002,"Ceiling fan regulator is broken and stuck on maximum speed",Electricity,Medium,Block B - Room 104,2026-03-01,admin_warden,Electrical Maintenance,in_progress
+HF-1003,"Wi-Fi access point in corridor is disconnecting every 5 minutes",Wi-Fi / Internet,Medium,Block C - 3rd Floor Wing,2026-03-02,it_lead,IT Support,pending
+HF-1004,"Common dustbin near water cooler overflowing with plastic waste",Cleaning and Hygiene,Low,Block A - Common Area,2026-03-02,admin_warden,Housekeeping,resolved
+HF-1005,"Washbasin drain pipe leaking water onto floor underneath",Plumbing,Medium,Block D - Room 312,2026-03-03,admin_warden,Plumbing Department,in_progress

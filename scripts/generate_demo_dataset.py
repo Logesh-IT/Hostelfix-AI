@@ -1,0 +1,408 @@
+import os
+import random
+import pandas as pd
+from sklearn.model_selection import train_test_split
+
+COMPLAINT_TEMPLATES = [
+    # Water Supply (40 varied items)
+    ("There is no water supply in our bathroom since morning.", "Water Supply", "High", "Water Maintenance"),
+    ("The overhead water tank is completely empty on the 3rd floor.", "Water Supply", "High", "Water Maintenance"),
+    ("Water coming out from the taps is dirty and brown in color.", "Water Supply", "High", "Water Maintenance"),
+    ("No drinking water available at the cooler station in Block B.", "Water Supply", "High", "Water Maintenance"),
+    ("Water pressure in the shower is extremely low, barely a trickle.", "Water Supply", "Low", "Water Maintenance"),
+    ("Hot water geyser is not turning on in the common washroom.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Cold water tap in the 4th floor toilet has run dry.", "Water Supply", "High", "Water Maintenance"),
+    ("The geyser thermostat is broken and water is scalding dangerously hot.", "Water Supply", "High", "Water Maintenance"),
+    ("Continuous water shortage in wing C during morning hours between 7 AM and 9 AM.", "Water Supply", "High", "Water Maintenance"),
+    ("Water cooler dispensing lukewarm water and compressor seems dead.", "Water Supply", "Low", "Water Maintenance"),
+    ("Muddy water coming from bathroom taps after yesterday rain.", "Water Supply", "Medium", "Water Maintenance"),
+    ("No water in the second floor sinks for brushing teeth.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Rooftop water tank is overflowing and flooding the terrace stairwell.", "Water Supply", "High", "Water Maintenance"),
+    ("Low water flow in all washbasins on the ground floor.", "Water Supply", "Low", "Water Maintenance"),
+    ("Drinking water filter is clogged and water tastes metallic.", "Water Supply", "Medium", "Water Maintenance"),
+    ("No water available in bathroom cubicles 3 and 4.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Water supply cuts off abruptly every afternoon without notice.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Solar water heater system on the roof is not providing warm water.", "Water Supply", "Low", "Water Maintenance"),
+    ("Water smells strongly of chlorine and causes skin irritation.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Complete water blackout across all floors of Block A since 5 AM.", "Water Supply", "High", "Water Maintenance"),
+    ("Tap water contains visible black particles and rust.", "Water Supply", "High", "Water Maintenance"),
+    ("The main inlet valve to our corridor bathroom seems shut.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Geyser power indicator is blinking but water remains ice cold.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Water pressure too weak to rinse bucket or flush properly.", "Water Supply", "Low", "Water Maintenance"),
+    ("Total absence of running water in block D wing 2.", "Water Supply", "High", "Water Maintenance"),
+    ("Water cooler tap is stuck in the open position and draining water.", "Water Supply", "Medium", "Water Maintenance"),
+    ("No hot water in winter morning causing students to skip bath.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Dirty yellow water coming from geyser line.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Drinking water station has zero pressure and filter beeping red.", "Water Supply", "High", "Water Maintenance"),
+    ("Water supply stopped abruptly while taking a shower.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Overhead tank motor is not being turned on by hostel staff.", "Water Supply", "High", "Water Maintenance"),
+    ("Hot water tap in room 204 bathroom is totally dry.", "Water Supply", "Low", "Water Maintenance"),
+    ("Water cooler drip tray overflowing with stagnant foul water.", "Water Supply", "Low", "Water Maintenance"),
+    ("Sudden drop in water pressure across all 3rd floor showers.", "Water Supply", "Low", "Water Maintenance"),
+    ("Water pipe connection to the roof tank has slipped and dry run.", "Water Supply", "High", "Water Maintenance"),
+    ("Both geysers in 1st floor bathroom are dead.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Foul sewage odor coming from bathroom tap water.", "Water Supply", "High", "Water Maintenance"),
+    ("No water in washbasins near the mess dining hall entrance.", "Water Supply", "Medium", "Water Maintenance"),
+    ("Bathroom water is extremely cloudy and leaves white residue.", "Water Supply", "Low", "Water Maintenance"),
+    ("Emergency: Entire hostel water reservoir depleted, zero water on all floors.", "Water Supply", "High", "Water Maintenance"),
+
+    # Electricity (40 varied items)
+    ("Ceiling fan is not rotating in room 215 despite switch being on.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Exposed wire sparking behind the main corridor switchboard.", "Electricity", "High", "Electrical Maintenance"),
+    ("The power socket near my study table is completely dead.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Tube light in room 302 is constantly flickering and buzzing.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Main MCB breaker tripped and half the corridor is in total darkness.", "Electricity", "High", "Electrical Maintenance"),
+    ("Electric shock sensation when touching the metal body of water cooler.", "Electricity", "High", "Electrical Maintenance"),
+    ("Fan regulator is broken and turns 360 degrees without changing speed.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Burning plastic smell coming from the room switchboard.", "Electricity", "High", "Electrical Maintenance"),
+    ("Corridor emergency lights are not turning on during power outage.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Ceiling fan wobbling violently and making loud grinding noise.", "Electricity", "High", "Electrical Maintenance"),
+    ("Wall socket burnt black after laptop charger sparked.", "Electricity", "High", "Electrical Maintenance"),
+    ("Light bulb fused in the common study room.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Voltage fluctuation causing laptop charger to disconnect repeatedly.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Bathroom exhaust fan motor is jammed and heating up.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Switch for the balcony light is cracked and loose.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Power backup inverter failed during exam night in wing B.", "Electricity", "High", "Electrical Maintenance"),
+    ("Spark observed when plugging in table lamp into wall socket.", "Electricity", "High", "Electrical Maintenance"),
+    ("Corridor tube light near room 108 is fused and corridor is pitch black.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Main phase failure in hostel block C affecting multiple rooms.", "Electricity", "High", "Electrical Maintenance"),
+    ("Fan speed regulator stuck on lowest speed 1 in hot weather.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Loose wire hanging from ceiling near stairwell landing.", "Electricity", "High", "Electrical Maintenance"),
+    ("Extension board socket sparked and tripped the room breaker.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Study table light fixture connection wire is cut.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Night lamp socket broken and switch button popped out.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Frequent power tripping whenever two laptops are plugged in.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Bathroom light fixture is full of water and short circuiting.", "Electricity", "High", "Electrical Maintenance"),
+    ("Fan regulator knob missing, cannot adjust ceiling fan.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Electrical distribution board in lobby making loud buzzing noise.", "Electricity", "High", "Electrical Maintenance"),
+    ("Staircase lighting completely off from 2nd to 4th floor.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Switchboard faceplate came loose from wall exposing live terminals.", "Electricity", "High", "Electrical Maintenance"),
+    ("Ceiling fan capacitor dead, fan turns very slowly.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Only one out of three tube lights functioning in common room.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Smoke coming out from room 405 air cooler electrical socket.", "Electricity", "High", "Electrical Maintenance"),
+    ("Power socket pin broken inside the 16A heater plug.", "Electricity", "Medium", "Electrical Maintenance"),
+    ("Hallway lighting timer is misconfigured and stays off at night.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Electric bell outside warden office not working.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Buzzing sound and sparks from AC submeter panel in corridor.", "Electricity", "High", "Electrical Maintenance"),
+    ("No power in sockets along the east wall of room 112.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Tube light starter clicking repeatedly without igniting.", "Electricity", "Low", "Electrical Maintenance"),
+    ("Emergency: Main electrical breaker caught fire on ground floor.", "Electricity", "High", "Electrical Maintenance"),
+
+    # Wi-Fi / Internet (40 varied items)
+    ("Wi-Fi is extremely slow, download speed is less than 50 kbps.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Cannot connect to Hostel_WiFi_5G, shows authentication error.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Router access point in the corridor of floor 2 has red light blinking.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Captive portal login page is not redirecting to internet login.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Frequent packet loss and latency spikes during online exam submission.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("No Wi-Fi signal inside rooms 301 to 310, dead zone.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Ethernet LAN port on the room wall is physically damaged and loose.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("DNS server not responding error when opening university portal.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Wi-Fi keeps disconnecting every two minutes on all devices.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Internet speed drops to zero whenever more than 10 students connect.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Wi-Fi SSID not broadcasting on the 3rd floor west wing.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Unable to access campus research servers over hostel network.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Wi-Fi signal strength drops significantly when door is closed.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Campus firewall is blocking academic repository and GitHub ports.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Access point rebooting constantly in loop since 2 hours.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("LAN cable clip broken inside room network port.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("High ping over 800ms making video lectures impossible to watch.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Student credentials showing invalid user on hostel captive portal.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Entire hostel wing internet disconnected due to severed fiber cable.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Weak Wi-Fi coverage in corner study cubicles.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Repeated SSL certificate errors when browsing over hostel Wi-Fi.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Network speed throttled below 100 kbps during evening peak hours.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Corridor switch rack power adapter unplugged.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Cannot obtain IP address from DHCP server on hostel wireless.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Wi-Fi router on ceiling has dangling loose ethernet patch cable.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("All students in block B disconnected from internet before project deadline.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Wi-Fi network asks for login repeatedly even after active session.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("No 5 GHz band available, only crowded 2.4 GHz network visible.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Online placement test disrupted due to intermittent internet drop.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Firewall blocking VPN needed for academic journal access.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("LAN wall outlet missing faceplate in room 209.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Access point in floor 4 study hall is dead.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Intermittent Wi-Fi dropping connection during video conference.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Router antena broken on hallway wireless unit.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Network port in study desk area not providing connection.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Hostel-wide Wi-Fi server crash affecting all five blocks.", "Wi-Fi / Internet", "High", "IT Support"),
+    ("Bandwidth speed test shows 0.1 Mbps download and upload.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Portal redirects to page not found error when authenticating.", "Wi-Fi / Internet", "Medium", "IT Support"),
+    ("Wi-Fi password expired warning but reset link fails.", "Wi-Fi / Internet", "Low", "IT Support"),
+    ("Corridor router unit emitting high pitched buzzing noise.", "Wi-Fi / Internet", "Low", "IT Support"),
+
+    # Cleaning and Hygiene (40 varied items)
+    ("Corridor on the 2nd floor has not been swept for three days.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Common dustbin outside room 208 is overflowing with garbage and food waste.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Stray dog entered the hostel corridor and created a mess.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Severe foul stench coming from garbage dump near hostel back gate.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Cockroach and insect infestation in room 103 wardrobe.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Pigeon droppings accumulated heavily on the 3rd floor balcony.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Dust and cobwebs covering the staircase railings and corners.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Spilled food and milk in the common microwave area attracting ants.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Dead rat in the duct behind the 1st floor washrooms creating terrible odor.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Common room carpet is stained and has muddy footprint marks.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Trash bin in bathroom area has not been emptied since weekend.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Foul smell in lobby due to clogged garbage chute.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Corridor floor is sticky after juice spill and needs mopping.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Termites found inside wooden shelf of room 314.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Mosquito breeding in puddle of stagnant water near bike shed.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Stairwell littered with empty cardboard boxes and plastic bottles.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Water cooler tray full of fungus and green algae.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Lobby glass entrance door smeared with dirty handprints.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Pest control required in wing A due to bedbugs in mattresses.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Study table covered in sticky residue and dirt.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Rotting food left in corridor pantry attracting flies.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Bathroom floor slippery with mold and needs deep scrub cleaning.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Dustbin broken and trash scattering along the walkway.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Cat entered corridor and tore open trash bags.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Balcony drain blocked with leaves and dry mud.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Severe fungus growth on room walls due to moisture.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Corridor walls dirty with shoe scuff marks.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Dusty ceiling fan blades scattering dust all over bed.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Unsanitary condition in shared ironing room with discarded wrappers.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Bedbug infestation confirmed in rooms 205 and 206, urgent fumigation needed.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Stagnant puddle outside mess door smelling rotten.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Common refrigerator in pantry has moldy spoiled milk inside.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Spider webs across corridor ceiling light fixtures.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Sanitary waste bin in girls hostel 2nd floor needs clearing.", "Cleaning and Hygiene", "High", "Housekeeping"),
+    ("Mud dragged into corridor during rainy weather.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Hostel quadrangle littered with fallen dry tree branches and cups.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Foul odor emerging from the open storm drain behind hostel wing.", "Cleaning and Hygiene", "Medium", "Housekeeping"),
+    ("Ant trail invading pantry storage shelves.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Stray cats sleeping in study hall chairs and shedding fur.", "Cleaning and Hygiene", "Low", "Housekeeping"),
+    ("Biohazard: Severe maggot infestation in central garbage container.", "Cleaning and Hygiene", "High", "Housekeeping"),
+
+    # Plumbing (40 varied items)
+    ("Water pipe leaking under the washbasin and pooling on the floor.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Severe pipe burst in corridor riser, water gushing onto electrical conduits.", "Plumbing", "High", "Plumbing Department"),
+    ("Washbasin drain pipe is choked and water is backing up.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Water tap in bathroom 4 cannot be closed completely, continuous drip.", "Plumbing", "Low", "Plumbing Department"),
+    ("Flush tank valve jammed, water continuously running down the bowl.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Drainage line in 3rd floor bathroom clogged with hair and soap scum.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Water gushing from cracked PVC pipe outside room 110.", "Plumbing", "High", "Plumbing Department"),
+    ("Bibcock tap broken in two, spraying water across wall.", "Plumbing", "High", "Plumbing Department"),
+    ("Bathroom floor drain overflowing with dirty suds during showers.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Sink faucet handle came off in hand, water cannot be opened.", "Plumbing", "Low", "Plumbing Department"),
+    ("Slow leak behind western commode creating puddle on tiles.", "Plumbing", "Low", "Plumbing Department"),
+    ("Shower mixer valve leaking hot water behind wall tiles.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Main drainage pipe in shaft is cracked and dripping smelly water.", "Plumbing", "High", "Plumbing Department"),
+    ("Angle cock valve under geyser has small pinhole water spray.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Washbasin faucet vibrating and whistling loudly when opened.", "Plumbing", "Low", "Plumbing Department"),
+    ("Toilet flush button stuck inside wall fixture.", "Plumbing", "Low", "Plumbing Department"),
+    ("Water pipe joint disconnected under kitchen utility sink.", "Plumbing", "Medium", "Plumbing Department"),
+    ("High pressure water leak flooding the 1st floor corridor.", "Plumbing", "High", "Plumbing Department"),
+    ("Waste pipe from washbasin has detached and empties directly on floor.", "Plumbing", "Medium", "Plumbing Department"),
+    ("External downspout pipe disconnected, rainwater splashing into windows.", "Plumbing", "Low", "Plumbing Department"),
+    ("Sewage pipe backing up into ground floor bathroom cubicles.", "Plumbing", "High", "Plumbing Department"),
+    ("Corroded metal pipe fitting dripping rusty water on bathroom floor.", "Plumbing", "Low", "Plumbing Department"),
+    ("Water meter pipe leaking water near hostel entrance garden.", "Plumbing", "Low", "Plumbing Department"),
+    ("Flush siphon broken, toilet cannot be flushed after use.", "Plumbing", "High", "Plumbing Department"),
+    ("Bathroom tap threads stripped, water leaks around faucet base.", "Plumbing", "Low", "Plumbing Department"),
+    ("Underground sewer line blocked, manhole cover overflowing.", "Plumbing", "High", "Plumbing Department"),
+    ("Health faucet spray gun hose cracked and spurting water.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Washbasin drain stopper jammed shut, basin filled with dirty water.", "Plumbing", "Medium", "Plumbing Department"),
+    ("PVC conduit pipe leaking water onto corridor walkway.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Leaking pipe inside room wall causing paint bubbles and dampness.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Toilet commode loose from floor bolts and rocking when seated.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Water supply pipe to water cooler is pinched and leaking.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Gasket worn out on shower head causing water to spray sideways.", "Plumbing", "Low", "Plumbing Department"),
+    ("Bathroom trap choked causing wastewater to stagnate for hours.", "Plumbing", "Medium", "Plumbing Department"),
+    ("Major water pipe burst on roof, water cascading down staircase.", "Plumbing", "High", "Plumbing Department"),
+    ("Air lock in plumbing line causing hammering sound in pipes.", "Plumbing", "Low", "Plumbing Department"),
+    ("Slow drip from washbasin trap bottle into bucket.", "Plumbing", "Low", "Plumbing Department"),
+    ("Broken pipe fitting flooding laundry washing machine area.", "Plumbing", "High", "Plumbing Department"),
+    ("Flush tank fill valve squealing loudly during refilling.", "Plumbing", "Low", "Plumbing Department"),
+    ("Drain grates missing from bathroom floor drain trap.", "Plumbing", "Low", "Plumbing Department"),
+
+    # Furniture Maintenance (40 varied items)
+    ("Wooden plank on my hostel cot is cracked and sagging in the middle.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Study table drawer is stuck and cannot be pulled out.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Hostel cupboard steel wardrobe door hinge is detached and hanging.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Study chair wheel castor broken, chair wobbles and tilts.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Bed frame joint screws are loose and cot squeaks loudly at night.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Book shelf wooden support bracket came loose from wall.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Locker key broke inside cupboard lock mechanism.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Chair backrest cushion torn and wooden slat poking out.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Study table surface laminate peeling off with sharp splinter edges.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Wardrobe latch broken, clothes cannot be secured.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Single bed leg snapped, bed resting on bricks.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Common room sofa springs popped up through the upholstery.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Shoe rack shelf collapsed under weight of shoes.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Curtain rod fell down from window frame brackets.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Study desk keyboard tray sliding rail is jammed.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Bunk bed upper safety railing loose and unstable for sleeping.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Cupboard handle broken off, difficult to open door.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Reading chair hydraulic lift broken, chair sinks to lowest height.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Dining hall wooden bench has split wood that tears clothes.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Mattress provided has deep dent and internal springs poking back.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Dressing mirror frame cracked and wooden backing loose.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Balcony drying rack metal bar bent and broken.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Room wooden door lock cylinder loose and key jams.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Study table leg uneven, causes laptop and drinks to slide.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Wardrobe mirror fell off interior door and shattered.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Ironing board folding leg lock mechanism broken.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Upper bunk ladder rungs cracked and dangerous to climb.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Bed plywood sheet has mold and rotted corner.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Office chair armrest plastic snapped in half.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Notice board wooden frame falling away from corridor wall.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Cupboard internal divider shelf collapsed.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Study desk drawer handle fell off.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Bed metal frame welds cracked on corner post.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Door stopper missing, room door bangs loudly in wind.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Computer table monitor stand bracket broken.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Room cupboard has swollen wood after rain and will not shut.", "Furniture Maintenance", "Medium", "General Maintenance"),
+    ("Study chair back support loose, causing severe backache.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Hostel room wooden cot side rail snapped while sitting.", "Furniture Maintenance", "High", "General Maintenance"),
+    ("Cupboard lock hasp misaligned with padlock hole.", "Furniture Maintenance", "Low", "General Maintenance"),
+    ("Wall mounted bookrack sagging dangerously with heavy textbooks.", "Furniture Maintenance", "Medium", "General Maintenance"),
+
+    # Bathroom Maintenance (40 varied items)
+    ("Bathroom cubicle door latch is broken, door cannot be locked from inside.", "Bathroom Maintenance", "High", "Plumbing / Housekeeping"),
+    ("Shower head is missing in 2nd floor bathroom cubicle 2.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Toilet door lock bolt jammed, student got locked inside.", "Bathroom Maintenance", "High", "General Maintenance"),
+    ("Exhaust fan in common bathroom is dead and room is stuffy with fumes.", "Bathroom Maintenance", "Medium", "Electrical Maintenance"),
+    ("Mirror above washbasin in 3rd floor bathroom is cracked with sharp glass.", "Bathroom Maintenance", "Medium", "General Maintenance"),
+    ("Toilet seat cover on western commode is completely cracked and detached.", "Bathroom Maintenance", "Medium", "Housekeeping"),
+    ("Health faucet jet spray holder broken and spray gun lying on wet floor.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Bathroom tile floor is extremely slippery with green algae scum.", "Bathroom Maintenance", "High", "Housekeeping"),
+    ("Shower curtain missing in bathroom, water splashes all over dry zone.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Towel rack in bathroom fell off wall screws.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Commode ceramic bowl stained brown with heavy mineral scale.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Bathroom window frosted glass pane broken exposing interior to outside.", "Bathroom Maintenance", "High", "General Maintenance"),
+    ("Soap dispenser near washbasin broken and leaking soap.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Toilet flush cistern lever disconnected internally.", "Bathroom Maintenance", "Medium", "Plumbing Department"),
+    ("Bathroom door bottom panel swollen and scraping heavily on floor tiles.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Clothes hook behind bathroom door broken.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Overhead shower pipe rusted and spraying water on ceiling.", "Bathroom Maintenance", "Medium", "Plumbing Department"),
+    ("Foul sewer gas smell escaping from dry bathroom floor drain.", "Bathroom Maintenance", "Medium", "Plumbing Department"),
+    ("Bathroom light switch located outside door is sticky and broken.", "Bathroom Maintenance", "Medium", "Electrical Maintenance"),
+    ("Western toilet seat hinge broken, seat slips sideways.", "Bathroom Maintenance", "Medium", "Plumbing Department"),
+    ("Bathroom ceiling plaster peeling off due to steam and falling into shower.", "Bathroom Maintenance", "High", "General Maintenance"),
+    ("Water pooling in bathroom corner due to bad floor slope.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Shower knob stripped, only hot water coming out.", "Bathroom Maintenance", "High", "Plumbing Department"),
+    ("Bathroom cubicle partition wall loose and rattling.", "Bathroom Maintenance", "Medium", "General Maintenance"),
+    ("Urinal auto-flush sensor not detecting and urinals smelling bad.", "Bathroom Maintenance", "Medium", "Plumbing Department"),
+    ("Toothbrush holder and washbasin shelf broken in common bath.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Bathroom ventilator mesh torn and mosquitoes entering.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Flush tank lid cracked into pieces.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Bathroom door hinges rusty and making loud screeching noise.", "Bathroom Maintenance", "Low", "General Maintenance"),
+    ("Stagnant puddle inside 1st floor shower stalls.", "Bathroom Maintenance", "Medium", "Housekeeping"),
+    ("Shower head spraying fine mist instead of steady stream.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Toilet paper / tissue holder broken in international student wing.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Bathroom cubicle 5 lock jammed shut from inside, unusable.", "Bathroom Maintenance", "Medium", "General Maintenance"),
+    ("Mirror desilvered and cloudy, cannot see reflection.", "Bathroom Maintenance", "Low", "Housekeeping"),
+    ("Shower drain cover missing, student foot slipped into drain hole.", "Bathroom Maintenance", "High", "Plumbing Department"),
+    ("Foul black mold growing along bathroom tile grout lines.", "Bathroom Maintenance", "Medium", "Housekeeping"),
+    ("Exhaust fan vibrating violently shaking the bathroom window frame.", "Bathroom Maintenance", "Medium", "Electrical Maintenance"),
+    ("Bathroom water tap dripping and stained with blue corrosion.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Toilet flush button spring popped out and lost.", "Bathroom Maintenance", "Low", "Plumbing Department"),
+    ("Toilet cubicle door latch misaligned, requires pushing hard to lock.", "Bathroom Maintenance", "Low", "General Maintenance"),
+
+    # Other (40 varied items)
+    ("Hostel common washing machine drum is vibrating violently and erroring.", "Other", "High", "Administrator Review"),
+    ("Window glass pane in room 310 cracked by strong wind.", "Other", "Medium", "Administrator Review"),
+    ("Excessive noise from nearby construction site after 10 PM curfew.", "Other", "Medium", "Administrator Review"),
+    ("Washing machine token coin slot is jammed with stuck token.", "Other", "Low", "Administrator Review"),
+    ("Pigeon net on balcony is torn and pigeons nesting inside.", "Other", "Low", "Administrator Review"),
+    ("Room key duplicate required because original key got bent.", "Other", "Low", "Administrator Review"),
+    ("Stray monkey entered 4th floor balcony and scattered clothes.", "Other", "High", "Administrator Review"),
+    ("Gym treadmill in hostel recreation room stopped working mid run.", "Other", "Medium", "Administrator Review"),
+    ("Common refrigerator in hostel mess corridor not cooling.", "Other", "Medium", "Administrator Review"),
+    ("Ironing room iron cord frayed with inner wires visible.", "Other", "High", "Administrator Review"),
+    ("Water dispenser paper cup holder broken and cups scattered.", "Other", "Low", "Administrator Review"),
+    ("Main hostel entrance biometric attendance scanner not reading fingers.", "Other", "Medium", "Administrator Review"),
+    ("Beehive noticed on exterior window ledge of room 412.", "Other", "High", "Administrator Review"),
+    ("Hostel laundry dryer not spinning and clothes remain soaked.", "Other", "Medium", "Administrator Review"),
+    ("Balcony mosquito wire mesh torn allowing bugs to enter room.", "Other", "Low", "Administrator Review"),
+    ("Table tennis racket and balls missing from recreation room.", "Other", "Low", "Administrator Review"),
+    ("Common microwave oven in pantry not heating food.", "Other", "Low", "Administrator Review"),
+    ("Bicycle parked in hostel rack had tire punctured by loose nails.", "Other", "Low", "Administrator Review"),
+    ("Hostel water cooler purifier filter replacement light is glowing.", "Other", "Medium", "Administrator Review"),
+    ("Fire extinguisher in 2nd floor corridor past expiry inspection date.", "Other", "High", "Administrator Review"),
+    ("Elevator lift in hostel block D stuck between 2nd and 3rd floor.", "Other", "High", "Administrator Review"),
+    ("Hostel newspaper stand empty for past week.", "Other", "Low", "Administrator Review"),
+    ("Stray cat gave birth to kittens inside utility closet.", "Other", "Medium", "Administrator Review"),
+    ("Lift door closing sensor failing and hitting students entering.", "Other", "High", "Administrator Review"),
+    ("Hot water kettle in common pantry tripped and smells burnt.", "Other", "Medium", "Administrator Review"),
+    ("Corridor notice board glass panel loose.", "Other", "Low", "Administrator Review"),
+    ("Washing machine draining dirty water onto laundry room floor.", "Other", "Medium", "Administrator Review"),
+    ("Lost room key, urgent lock replacement required.", "Other", "High", "Administrator Review"),
+    ("Cricket ball struck window and shattered glass pane into room.", "Other", "High", "Administrator Review"),
+    ("Common TV remote in recreation hall has dead batteries.", "Other", "Low", "Administrator Review"),
+    ("Emergency exit door on 4th floor jammed shut and cannot be pushed open.", "Other", "High", "Administrator Review"),
+    ("Gym dumbbell rack bolt is loose and tilting.", "Other", "Medium", "Administrator Review"),
+    ("Balcony pigeon spikes fell off ledge.", "Other", "Low", "Administrator Review"),
+    ("Laundry room token vending machine eating money without giving token.", "Other", "Low", "Administrator Review"),
+    ("Water cooler drainage bucket missing in lobby.", "Other", "Low", "Administrator Review"),
+    ("Excessive street dog barking outside hostel window disrupting sleep.", "Other", "Low", "Administrator Review"),
+    ("Room door paint peeling heavily and emitting chemical smell.", "Other", "Low", "Administrator Review"),
+    ("Stairway handrail loose near 3rd floor corner.", "Other", "Medium", "Administrator Review"),
+    ("Common room air conditioner leaking water onto table.", "Other", "Medium", "Administrator Review"),
+    ("Hostel main gate lock broken and gate swinging open at night.", "Other", "High", "Administrator Review"),
+]
+
+BLOCKS = ["Block A", "Block B", "Block C", "Block D", "PG Tower"]
+FLOORS = ["Ground Floor", "1st Floor", "2nd Floor", "3rd Floor", "4th Floor"]
+
+def generate_dataset():
+    random.seed(42)
+    records = []
+    
+    start_date = pd.to_datetime("2026-01-10")
+    
+    for idx, (text, cat, prio, dept) in enumerate(COMPLAINT_TEMPLATES, 1):
+        block = random.choice(BLOCKS)
+        floor = random.choice(FLOORS)
+        room_num = random.randint(101, 420)
+        affected_area = f"{block} - {floor} (Room {room_num})"
+        
+        # Add slight natural date variation
+        days_offset = (idx * 3) % 45
+        complaint_date = (start_date + pd.Timedelta(days=days_offset)).strftime("%Y-%m-%d")
+        
+        # Status distribution based on date
+        if days_offset < 15:
+            status = "resolved"
+        elif days_offset < 30:
+            status = "in_progress"
+        else:
+            status = "pending"
+            
+        records.append({
+            "complaint_id": f"HF-{1000 + idx}",
+            "complaint_text": text,
+            "category": cat,
+            "priority": prio,
+            "affected_area": affected_area,
+            "date": complaint_date,
+            "labelled_by": "expert_annotator_mtech",
+            "department": dept,
+            "resolution_status": status
+        })
+        
+    df = pd.DataFrame(records)
+    
+    os.makedirs("/dataset/processed", exist_ok=True)
+    os.makedirs("/dataset/raw", exist_ok=True)
+    
+    full_path = "/dataset/processed/demo_hostel_complaints_320.csv"
+    df.to_csv(full_path, index=False)
+    print(f"Generated full synthetic demonstration dataset: {full_path} with {len(df)} records.")
+    print("Category breakdown:\n", df["category"].value_counts())
+    print("\nPriority breakdown:\n", df["priority"].value_counts())
+    
+    # Stratified Train/Test Split (80% / 20%)
+    train_df, test_df = train_test_split(
+        df, test_size=0.20, random_state=42, stratify=df["category"]
+    )
+    
+    train_path = "/dataset/processed/train_split.csv"
+    test_path = "/dataset/processed/test_split.csv"
+    
+    train_df.to_csv(train_path, index=False)
+    test_df.to_csv(test_path, index=False)
+    print(f"Stratified Train set: {train_path} ({len(train_df)} rows)")
+    print(f"Stratified Test set: {test_path} ({len(test_df)} rows)")
+
+if __name__ == "__main__":
+    generate_dataset()

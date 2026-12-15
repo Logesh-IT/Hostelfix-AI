@@ -1,0 +1,51 @@
+complaint_id,student_name,room_no,complaint_text,category,priority,affected_area,date,labelled_by,department,resolution_status
+HF-001,Arun Kumar,609,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-04,student_self,Water Maintenance,pending
+HF-002,Vignesh Raj,201,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-02,student_self,Electrical Maintenance,pending
+HF-003,Rahul Sharma,503,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-05,student_self,IT Support,pending
+HF-004,Karthik S,102,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-03,student_self,Housekeeping,pending
+HF-005,Pradeep Kumar,803,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-01,student_self,Plumbing Department,pending
+HF-006,Sanjay Kumar,707,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-04,student_self,General Maintenance,pending
+HF-007,Ashwin R,206,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-02,student_self,General Maintenance,pending
+HF-008,Rohit Verma,307,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-05,student_self,Administrator Review,pending
+HF-009,Ajay Kumar,501,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-03,student_self,Water Maintenance,pending
+HF-010,Naveen Kumar,403,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-01,student_self,Electrical Maintenance,pending
+HF-011,Harish R,506,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-04,student_self,IT Support,pending
+HF-012,Suresh B,508,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-02,student_self,Housekeeping,pending
+HF-013,Balaji K,708,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-05,student_self,Plumbing Department,pending
+HF-014,Manoj Kumar,210,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-03,student_self,General Maintenance,pending
+HF-015,Dinesh R,610,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-01,student_self,General Maintenance,pending
+HF-016,Varun S,606,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-04,student_self,Administrator Review,pending
+HF-017,Akash M,703,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-02,student_self,Water Maintenance,pending
+HF-018,Gokul N,801,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-05,student_self,Electrical Maintenance,pending
+HF-019,Vivek P,602,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-03,student_self,IT Support,pending
+HF-020,Surya K,607,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-01,student_self,Housekeeping,pending
+HF-021,Aravind R,510,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-04,student_self,Plumbing Department,pending
+HF-022,Senthil Kumar,906,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-02,student_self,General Maintenance,pending
+HF-023,Madhan G,810,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-05,student_self,General Maintenance,pending
+HF-024,Lokesh V,704,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-03,student_self,Administrator Review,pending
+HF-025,Nithin R,404,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-01,student_self,Water Maintenance,pending
+HF-026,Ramesh K,109,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-04,student_self,Electrical Maintenance,pending
+HF-027,Saravanan P,408,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-02,student_self,IT Support,pending
+HF-028,Yogesh M,802,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-05,student_self,Housekeeping,pending
+HF-029,Abishek R,401,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-03,student_self,Plumbing Department,pending
+HF-030,Ganesh K,504,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-01,student_self,General Maintenance,pending
+HF-031,Mukesh S,702,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-04,student_self,General Maintenance,pending
+HF-032,Pranav R,502,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-02,student_self,Administrator Review,pending
+HF-033,Kishore V,410,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-05,student_self,Water Maintenance,pending
+HF-034,Dhinesh Kumar,909,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-03,student_self,Electrical Maintenance,pending
+HF-035,Bharath R,507,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-01,student_self,IT Support,pending
+HF-036,Arjun K,808,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-04,student_self,Housekeeping,pending
+HF-037,Sathish M,203,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-02,student_self,Plumbing Department,pending
+HF-038,Naveen Raj,407,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-05,student_self,General Maintenance,pending
+HF-039,Deepak Kumar,304,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-03,student_self,General Maintenance,pending
+HF-040,Jagan M,209,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-01,student_self,Administrator Review,pending
+HF-041,Manikandan R,706,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-04,student_self,Water Maintenance,pending
+HF-042,Praveen K,709,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-02,student_self,Electrical Maintenance,pending
+HF-043,Mithun S,603,Internet speed is extremely slow during evening hours,Wi-Fi / Internet,Medium,Block B,2026-11-05,student_self,IT Support,pending
+HF-044,Vasanth R,108,Garbage bin is overflowing and creating bad smell,Cleaning and Hygiene,Low,Block B,2026-11-03,student_self,Housekeeping,pending
+HF-045,Naren K,405,Washbasin drain is clogged and water is not draining,Plumbing,Medium,Block B,2026-11-01,student_self,Plumbing Department,pending
+HF-046,Sridhar M,804,Study table drawer is damaged and stuck,Furniture Maintenance,Low,Block B,2026-11-04,student_self,General Maintenance,pending
+HF-047,Ragul P,103,Bathroom door latch is broken and cannot be locked,Bathroom Maintenance,High,Block B,2026-11-02,student_self,General Maintenance,pending
+HF-048,Kavin R,207,Washing machine shows error and stops midway,Other,Medium,Block B,2026-11-05,student_self,Administrator Review,pending
+HF-049,Tharun K,409,No water coming in common bathroom since early morning,Water Supply,High,Block B,2026-11-03,student_self,Water Maintenance,pending
+HF-050,Mohan Raj,601,Tube light near study area keeps flickering,Electricity,Medium,Block B,2026-11-01,student_self,Electrical Maintenance,pending

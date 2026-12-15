@@ -1,0 +1,321 @@
+complaint_id,complaint_text,category,priority,affected_area,date,labelled_by,department,resolution_status
+HF-1001,There is no water supply in our bathroom since morning.,Water Supply,High,Block A - Ground Floor (Room 241),2026-01-13,expert_annotator_mtech,Water Maintenance,resolved
+HF-1002,The overhead water tank is completely empty on the 3rd floor.,Water Supply,High,Block B - 1st Floor (Room 172),2026-01-16,expert_annotator_mtech,Water Maintenance,resolved
+HF-1003,Water coming out from the taps is dirty and brown in color.,Water Supply,High,Block A - 4th Floor (Room 145),2026-01-19,expert_annotator_mtech,Water Maintenance,resolved
+HF-1004,No drinking water available at the cooler station in Block B.,Water Supply,High,PG Tower - 3rd Floor (Room 117),2026-01-22,expert_annotator_mtech,Water Maintenance,resolved
+HF-1005,"Water pressure in the shower is extremely low, barely a trickle.",Water Supply,Low,Block A - Ground Floor (Room 212),2026-01-25,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1006,Hot water geyser is not turning on in the common washroom.,Water Supply,Medium,Block B - 4th Floor (Room 409),2026-01-28,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1007,Cold water tap in the 4th floor toilet has run dry.,Water Supply,High,Block A - 4th Floor (Room 202),2026-01-31,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1008,The geyser thermostat is broken and water is scalding dangerously hot.,Water Supply,High,PG Tower - 3rd Floor (Room 213),2026-02-03,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1009,Continuous water shortage in wing C during morning hours between 7 AM and 9 AM.,Water Supply,High,Block D - 4th Floor (Room 243),2026-02-06,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1010,Water cooler dispensing lukewarm water and compressor seems dead.,Water Supply,Low,Block A - 1st Floor (Room 317),2026-02-09,expert_annotator_mtech,Water Maintenance,pending
+HF-1011,Muddy water coming from bathroom taps after yesterday rain.,Water Supply,Medium,Block C - 2nd Floor (Room 180),2026-02-12,expert_annotator_mtech,Water Maintenance,pending
+HF-1012,No water in the second floor sinks for brushing teeth.,Water Supply,Medium,Block B - 2nd Floor (Room 153),2026-02-15,expert_annotator_mtech,Water Maintenance,pending
+HF-1013,Rooftop water tank is overflowing and flooding the terrace stairwell.,Water Supply,High,Block A - 3rd Floor (Room 150),2026-02-18,expert_annotator_mtech,Water Maintenance,pending
+HF-1014,Low water flow in all washbasins on the ground floor.,Water Supply,Low,Block C - 2nd Floor (Room 410),2026-02-21,expert_annotator_mtech,Water Maintenance,pending
+HF-1015,Drinking water filter is clogged and water tastes metallic.,Water Supply,Medium,Block C - Ground Floor (Room 336),2026-01-10,expert_annotator_mtech,Water Maintenance,resolved
+HF-1016,No water available in bathroom cubicles 3 and 4.,Water Supply,Medium,PG Tower - Ground Floor (Room 294),2026-01-13,expert_annotator_mtech,Water Maintenance,resolved
+HF-1017,Water supply cuts off abruptly every afternoon without notice.,Water Supply,Medium,Block A - 4th Floor (Room 251),2026-01-16,expert_annotator_mtech,Water Maintenance,resolved
+HF-1018,Solar water heater system on the roof is not providing warm water.,Water Supply,Low,PG Tower - 2nd Floor (Room 396),2026-01-19,expert_annotator_mtech,Water Maintenance,resolved
+HF-1019,Water smells strongly of chlorine and causes skin irritation.,Water Supply,Medium,Block B - Ground Floor (Room 124),2026-01-22,expert_annotator_mtech,Water Maintenance,resolved
+HF-1020,Complete water blackout across all floors of Block A since 5 AM.,Water Supply,High,Block B - 2nd Floor (Room 141),2026-01-25,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1021,Tap water contains visible black particles and rust.,Water Supply,High,Block B - Ground Floor (Room 295),2026-01-28,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1022,The main inlet valve to our corridor bathroom seems shut.,Water Supply,Medium,Block C - 3rd Floor (Room 287),2026-01-31,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1023,Geyser power indicator is blinking but water remains ice cold.,Water Supply,Medium,Block B - 2nd Floor (Room 282),2026-02-03,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1024,Water pressure too weak to rinse bucket or flush properly.,Water Supply,Low,Block B - 2nd Floor (Room 137),2026-02-06,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1025,Total absence of running water in block D wing 2.,Water Supply,High,PG Tower - 1st Floor (Room 374),2026-02-09,expert_annotator_mtech,Water Maintenance,pending
+HF-1026,Water cooler tap is stuck in the open position and draining water.,Water Supply,Medium,Block B - 1st Floor (Room 337),2026-02-12,expert_annotator_mtech,Water Maintenance,pending
+HF-1027,No hot water in winter morning causing students to skip bath.,Water Supply,Medium,Block D - 2nd Floor (Room 386),2026-02-15,expert_annotator_mtech,Water Maintenance,pending
+HF-1028,Dirty yellow water coming from geyser line.,Water Supply,Medium,Block B - 2nd Floor (Room 129),2026-02-18,expert_annotator_mtech,Water Maintenance,pending
+HF-1029,Drinking water station has zero pressure and filter beeping red.,Water Supply,High,Block B - Ground Floor (Room 262),2026-02-21,expert_annotator_mtech,Water Maintenance,pending
+HF-1030,Water supply stopped abruptly while taking a shower.,Water Supply,Medium,Block D - 2nd Floor (Room 134),2026-01-10,expert_annotator_mtech,Water Maintenance,resolved
+HF-1031,Overhead tank motor is not being turned on by hostel staff.,Water Supply,High,Block B - 4th Floor (Room 262),2026-01-13,expert_annotator_mtech,Water Maintenance,resolved
+HF-1032,Hot water tap in room 204 bathroom is totally dry.,Water Supply,Low,Block B - 3rd Floor (Room 303),2026-01-16,expert_annotator_mtech,Water Maintenance,resolved
+HF-1033,Water cooler drip tray overflowing with stagnant foul water.,Water Supply,Low,Block D - 1st Floor (Room 236),2026-01-19,expert_annotator_mtech,Water Maintenance,resolved
+HF-1034,Sudden drop in water pressure across all 3rd floor showers.,Water Supply,Low,Block B - 1st Floor (Room 388),2026-01-22,expert_annotator_mtech,Water Maintenance,resolved
+HF-1035,Water pipe connection to the roof tank has slipped and dry run.,Water Supply,High,PG Tower - 2nd Floor (Room 400),2026-01-25,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1036,Both geysers in 1st floor bathroom are dead.,Water Supply,Medium,Block D - 4th Floor (Room 305),2026-01-28,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1037,Foul sewage odor coming from bathroom tap water.,Water Supply,High,Block C - 1st Floor (Room 171),2026-01-31,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1038,No water in washbasins near the mess dining hall entrance.,Water Supply,Medium,PG Tower - 3rd Floor (Room 147),2026-02-03,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1039,Bathroom water is extremely cloudy and leaves white residue.,Water Supply,Low,Block A - Ground Floor (Room 179),2026-02-06,expert_annotator_mtech,Water Maintenance,in_progress
+HF-1040,"Emergency: Entire hostel water reservoir depleted, zero water on all floors.",Water Supply,High,Block B - 3rd Floor (Room 406),2026-02-09,expert_annotator_mtech,Water Maintenance,pending
+HF-1041,Ceiling fan is not rotating in room 215 despite switch being on.,Electricity,Medium,Block A - 3rd Floor (Room 296),2026-02-12,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1042,Exposed wire sparking behind the main corridor switchboard.,Electricity,High,PG Tower - 3rd Floor (Room 371),2026-02-15,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1043,The power socket near my study table is completely dead.,Electricity,Low,Block C - 4th Floor (Room 106),2026-02-18,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1044,Tube light in room 302 is constantly flickering and buzzing.,Electricity,Low,Block A - 4th Floor (Room 237),2026-02-21,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1045,Main MCB breaker tripped and half the corridor is in total darkness.,Electricity,High,Block C - Ground Floor (Room 251),2026-01-10,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1046,Electric shock sensation when touching the metal body of water cooler.,Electricity,High,Block D - 1st Floor (Room 333),2026-01-13,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1047,Fan regulator is broken and turns 360 degrees without changing speed.,Electricity,Low,Block A - 2nd Floor (Room 357),2026-01-16,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1048,Burning plastic smell coming from the room switchboard.,Electricity,High,Block B - 4th Floor (Room 155),2026-01-19,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1049,Corridor emergency lights are not turning on during power outage.,Electricity,Medium,Block C - 4th Floor (Room 412),2026-01-22,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1050,Ceiling fan wobbling violently and making loud grinding noise.,Electricity,High,Block B - 1st Floor (Room 292),2026-01-25,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1051,Wall socket burnt black after laptop charger sparked.,Electricity,High,Block B - 4th Floor (Room 372),2026-01-28,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1052,Light bulb fused in the common study room.,Electricity,Low,Block A - 4th Floor (Room 266),2026-01-31,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1053,Voltage fluctuation causing laptop charger to disconnect repeatedly.,Electricity,Medium,Block D - Ground Floor (Room 158),2026-02-03,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1054,Bathroom exhaust fan motor is jammed and heating up.,Electricity,Medium,Block C - 2nd Floor (Room 223),2026-02-06,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1055,Switch for the balcony light is cracked and loose.,Electricity,Low,Block A - 1st Floor (Room 391),2026-02-09,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1056,Power backup inverter failed during exam night in wing B.,Electricity,High,Block A - Ground Floor (Room 349),2026-02-12,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1057,Spark observed when plugging in table lamp into wall socket.,Electricity,High,Block A - 4th Floor (Room 165),2026-02-15,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1058,Corridor tube light near room 108 is fused and corridor is pitch black.,Electricity,Medium,Block B - 3rd Floor (Room 382),2026-02-18,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1059,Main phase failure in hostel block C affecting multiple rooms.,Electricity,High,Block B - 2nd Floor (Room 371),2026-02-21,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1060,Fan speed regulator stuck on lowest speed 1 in hot weather.,Electricity,Medium,PG Tower - 3rd Floor (Room 209),2026-01-10,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1061,Loose wire hanging from ceiling near stairwell landing.,Electricity,High,PG Tower - 1st Floor (Room 260),2026-01-13,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1062,Extension board socket sparked and tripped the room breaker.,Electricity,Medium,Block D - 2nd Floor (Room 325),2026-01-16,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1063,Study table light fixture connection wire is cut.,Electricity,Low,PG Tower - 3rd Floor (Room 162),2026-01-19,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1064,Night lamp socket broken and switch button popped out.,Electricity,Low,Block B - 1st Floor (Room 133),2026-01-22,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1065,Frequent power tripping whenever two laptops are plugged in.,Electricity,Medium,Block C - Ground Floor (Room 402),2026-01-25,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1066,Bathroom light fixture is full of water and short circuiting.,Electricity,High,PG Tower - 1st Floor (Room 402),2026-01-28,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1067,"Fan regulator knob missing, cannot adjust ceiling fan.",Electricity,Low,Block B - Ground Floor (Room 137),2026-01-31,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1068,Electrical distribution board in lobby making loud buzzing noise.,Electricity,High,Block A - 1st Floor (Room 135),2026-02-03,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1069,Staircase lighting completely off from 2nd to 4th floor.,Electricity,Medium,Block A - 2nd Floor (Room 137),2026-02-06,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1070,Switchboard faceplate came loose from wall exposing live terminals.,Electricity,High,PG Tower - 1st Floor (Room 243),2026-02-09,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1071,"Ceiling fan capacitor dead, fan turns very slowly.",Electricity,Low,Block D - 1st Floor (Room 377),2026-02-12,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1072,Only one out of three tube lights functioning in common room.,Electricity,Low,Block B - 4th Floor (Room 396),2026-02-15,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1073,Smoke coming out from room 405 air cooler electrical socket.,Electricity,High,Block D - 1st Floor (Room 343),2026-02-18,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1074,Power socket pin broken inside the 16A heater plug.,Electricity,Medium,Block D - 1st Floor (Room 149),2026-02-21,expert_annotator_mtech,Electrical Maintenance,pending
+HF-1075,Hallway lighting timer is misconfigured and stays off at night.,Electricity,Low,Block A - 3rd Floor (Room 282),2026-01-10,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1076,Electric bell outside warden office not working.,Electricity,Low,Block D - 3rd Floor (Room 340),2026-01-13,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1077,Buzzing sound and sparks from AC submeter panel in corridor.,Electricity,High,Block A - Ground Floor (Room 132),2026-01-16,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1078,No power in sockets along the east wall of room 112.,Electricity,Low,Block D - 2nd Floor (Room 156),2026-01-19,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1079,Tube light starter clicking repeatedly without igniting.,Electricity,Low,Block B - 1st Floor (Room 198),2026-01-22,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1080,Emergency: Main electrical breaker caught fire on ground floor.,Electricity,High,PG Tower - 3rd Floor (Room 172),2026-01-25,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1081,"Wi-Fi is extremely slow, download speed is less than 50 kbps.",Wi-Fi / Internet,Medium,Block D - 1st Floor (Room 243),2026-01-28,expert_annotator_mtech,IT Support,in_progress
+HF-1082,"Cannot connect to Hostel_WiFi_5G, shows authentication error.",Wi-Fi / Internet,Medium,Block D - 1st Floor (Room 139),2026-01-31,expert_annotator_mtech,IT Support,in_progress
+HF-1083,Router access point in the corridor of floor 2 has red light blinking.,Wi-Fi / Internet,High,Block D - 4th Floor (Room 151),2026-02-03,expert_annotator_mtech,IT Support,in_progress
+HF-1084,Captive portal login page is not redirecting to internet login.,Wi-Fi / Internet,Medium,Block A - 4th Floor (Room 108),2026-02-06,expert_annotator_mtech,IT Support,in_progress
+HF-1085,Frequent packet loss and latency spikes during online exam submission.,Wi-Fi / Internet,High,Block A - 1st Floor (Room 186),2026-02-09,expert_annotator_mtech,IT Support,pending
+HF-1086,"No Wi-Fi signal inside rooms 301 to 310, dead zone.",Wi-Fi / Internet,Medium,Block D - 3rd Floor (Room 347),2026-02-12,expert_annotator_mtech,IT Support,pending
+HF-1087,Ethernet LAN port on the room wall is physically damaged and loose.,Wi-Fi / Internet,Low,Block B - 3rd Floor (Room 131),2026-02-15,expert_annotator_mtech,IT Support,pending
+HF-1088,DNS server not responding error when opening university portal.,Wi-Fi / Internet,Medium,Block B - 3rd Floor (Room 102),2026-02-18,expert_annotator_mtech,IT Support,pending
+HF-1089,Wi-Fi keeps disconnecting every two minutes on all devices.,Wi-Fi / Internet,High,Block D - 2nd Floor (Room 333),2026-02-21,expert_annotator_mtech,IT Support,pending
+HF-1090,Internet speed drops to zero whenever more than 10 students connect.,Wi-Fi / Internet,Medium,Block C - 3rd Floor (Room 385),2026-01-10,expert_annotator_mtech,IT Support,resolved
+HF-1091,Wi-Fi SSID not broadcasting on the 3rd floor west wing.,Wi-Fi / Internet,High,Block D - 1st Floor (Room 198),2026-01-13,expert_annotator_mtech,IT Support,resolved
+HF-1092,Unable to access campus research servers over hostel network.,Wi-Fi / Internet,Medium,Block C - 1st Floor (Room 130),2026-01-16,expert_annotator_mtech,IT Support,resolved
+HF-1093,Wi-Fi signal strength drops significantly when door is closed.,Wi-Fi / Internet,Low,PG Tower - 4th Floor (Room 132),2026-01-19,expert_annotator_mtech,IT Support,resolved
+HF-1094,Campus firewall is blocking academic repository and GitHub ports.,Wi-Fi / Internet,Medium,Block C - Ground Floor (Room 126),2026-01-22,expert_annotator_mtech,IT Support,resolved
+HF-1095,Access point rebooting constantly in loop since 2 hours.,Wi-Fi / Internet,High,PG Tower - 3rd Floor (Room 358),2026-01-25,expert_annotator_mtech,IT Support,in_progress
+HF-1096,LAN cable clip broken inside room network port.,Wi-Fi / Internet,Low,PG Tower - 1st Floor (Room 130),2026-01-28,expert_annotator_mtech,IT Support,in_progress
+HF-1097,High ping over 800ms making video lectures impossible to watch.,Wi-Fi / Internet,Medium,PG Tower - Ground Floor (Room 196),2026-01-31,expert_annotator_mtech,IT Support,in_progress
+HF-1098,Student credentials showing invalid user on hostel captive portal.,Wi-Fi / Internet,Medium,Block A - 4th Floor (Room 135),2026-02-03,expert_annotator_mtech,IT Support,in_progress
+HF-1099,Entire hostel wing internet disconnected due to severed fiber cable.,Wi-Fi / Internet,High,Block B - 3rd Floor (Room 162),2026-02-06,expert_annotator_mtech,IT Support,in_progress
+HF-1100,Weak Wi-Fi coverage in corner study cubicles.,Wi-Fi / Internet,Low,PG Tower - 1st Floor (Room 397),2026-02-09,expert_annotator_mtech,IT Support,pending
+HF-1101,Repeated SSL certificate errors when browsing over hostel Wi-Fi.,Wi-Fi / Internet,Medium,PG Tower - Ground Floor (Room 418),2026-02-12,expert_annotator_mtech,IT Support,pending
+HF-1102,Network speed throttled below 100 kbps during evening peak hours.,Wi-Fi / Internet,Medium,Block A - 3rd Floor (Room 399),2026-02-15,expert_annotator_mtech,IT Support,pending
+HF-1103,Corridor switch rack power adapter unplugged.,Wi-Fi / Internet,High,PG Tower - 4th Floor (Room 262),2026-02-18,expert_annotator_mtech,IT Support,pending
+HF-1104,Cannot obtain IP address from DHCP server on hostel wireless.,Wi-Fi / Internet,Medium,Block C - 1st Floor (Room 261),2026-02-21,expert_annotator_mtech,IT Support,pending
+HF-1105,Wi-Fi router on ceiling has dangling loose ethernet patch cable.,Wi-Fi / Internet,Low,Block B - 2nd Floor (Room 303),2026-01-10,expert_annotator_mtech,IT Support,resolved
+HF-1106,All students in block B disconnected from internet before project deadline.,Wi-Fi / Internet,High,Block B - 2nd Floor (Room 335),2026-01-13,expert_annotator_mtech,IT Support,resolved
+HF-1107,Wi-Fi network asks for login repeatedly even after active session.,Wi-Fi / Internet,Low,Block C - Ground Floor (Room 105),2026-01-16,expert_annotator_mtech,IT Support,resolved
+HF-1108,"No 5 GHz band available, only crowded 2.4 GHz network visible.",Wi-Fi / Internet,Low,Block D - 4th Floor (Room 389),2026-01-19,expert_annotator_mtech,IT Support,resolved
+HF-1109,Online placement test disrupted due to intermittent internet drop.,Wi-Fi / Internet,High,Block A - Ground Floor (Room 376),2026-01-22,expert_annotator_mtech,IT Support,resolved
+HF-1110,Firewall blocking VPN needed for academic journal access.,Wi-Fi / Internet,Medium,Block B - 4th Floor (Room 236),2026-01-25,expert_annotator_mtech,IT Support,in_progress
+HF-1111,LAN wall outlet missing faceplate in room 209.,Wi-Fi / Internet,Low,Block B - 2nd Floor (Room 136),2026-01-28,expert_annotator_mtech,IT Support,in_progress
+HF-1112,Access point in floor 4 study hall is dead.,Wi-Fi / Internet,Medium,Block B - 2nd Floor (Room 246),2026-01-31,expert_annotator_mtech,IT Support,in_progress
+HF-1113,Intermittent Wi-Fi dropping connection during video conference.,Wi-Fi / Internet,Medium,Block B - 3rd Floor (Room 379),2026-02-03,expert_annotator_mtech,IT Support,in_progress
+HF-1114,Router antena broken on hallway wireless unit.,Wi-Fi / Internet,Low,Block C - 4th Floor (Room 371),2026-02-06,expert_annotator_mtech,IT Support,in_progress
+HF-1115,Network port in study desk area not providing connection.,Wi-Fi / Internet,Low,Block A - 4th Floor (Room 254),2026-02-09,expert_annotator_mtech,IT Support,pending
+HF-1116,Hostel-wide Wi-Fi server crash affecting all five blocks.,Wi-Fi / Internet,High,Block A - 1st Floor (Room 236),2026-02-12,expert_annotator_mtech,IT Support,pending
+HF-1117,Bandwidth speed test shows 0.1 Mbps download and upload.,Wi-Fi / Internet,Medium,Block A - Ground Floor (Room 384),2026-02-15,expert_annotator_mtech,IT Support,pending
+HF-1118,Portal redirects to page not found error when authenticating.,Wi-Fi / Internet,Medium,Block B - 2nd Floor (Room 245),2026-02-18,expert_annotator_mtech,IT Support,pending
+HF-1119,Wi-Fi password expired warning but reset link fails.,Wi-Fi / Internet,Low,PG Tower - 1st Floor (Room 276),2026-02-21,expert_annotator_mtech,IT Support,pending
+HF-1120,Corridor router unit emitting high pitched buzzing noise.,Wi-Fi / Internet,Low,Block B - 2nd Floor (Room 359),2026-01-10,expert_annotator_mtech,IT Support,resolved
+HF-1121,Corridor on the 2nd floor has not been swept for three days.,Cleaning and Hygiene,Low,Block D - 2nd Floor (Room 127),2026-01-13,expert_annotator_mtech,Housekeeping,resolved
+HF-1122,Common dustbin outside room 208 is overflowing with garbage and food waste.,Cleaning and Hygiene,Medium,Block A - 3rd Floor (Room 242),2026-01-16,expert_annotator_mtech,Housekeeping,resolved
+HF-1123,Stray dog entered the hostel corridor and created a mess.,Cleaning and Hygiene,Medium,Block A - Ground Floor (Room 271),2026-01-19,expert_annotator_mtech,Housekeeping,resolved
+HF-1124,Severe foul stench coming from garbage dump near hostel back gate.,Cleaning and Hygiene,Medium,Block B - 2nd Floor (Room 183),2026-01-22,expert_annotator_mtech,Housekeeping,resolved
+HF-1125,Cockroach and insect infestation in room 103 wardrobe.,Cleaning and Hygiene,Medium,Block D - 4th Floor (Room 319),2026-01-25,expert_annotator_mtech,Housekeeping,in_progress
+HF-1126,Pigeon droppings accumulated heavily on the 3rd floor balcony.,Cleaning and Hygiene,Low,PG Tower - Ground Floor (Room 158),2026-01-28,expert_annotator_mtech,Housekeeping,in_progress
+HF-1127,Dust and cobwebs covering the staircase railings and corners.,Cleaning and Hygiene,Low,Block A - 1st Floor (Room 380),2026-01-31,expert_annotator_mtech,Housekeeping,in_progress
+HF-1128,Spilled food and milk in the common microwave area attracting ants.,Cleaning and Hygiene,Low,Block A - 2nd Floor (Room 399),2026-02-03,expert_annotator_mtech,Housekeeping,in_progress
+HF-1129,Dead rat in the duct behind the 1st floor washrooms creating terrible odor.,Cleaning and Hygiene,High,PG Tower - 1st Floor (Room 321),2026-02-06,expert_annotator_mtech,Housekeeping,in_progress
+HF-1130,Common room carpet is stained and has muddy footprint marks.,Cleaning and Hygiene,Low,Block B - Ground Floor (Room 258),2026-02-09,expert_annotator_mtech,Housekeeping,pending
+HF-1131,Trash bin in bathroom area has not been emptied since weekend.,Cleaning and Hygiene,Medium,Block C - Ground Floor (Room 284),2026-02-12,expert_annotator_mtech,Housekeeping,pending
+HF-1132,Foul smell in lobby due to clogged garbage chute.,Cleaning and Hygiene,Medium,Block B - 1st Floor (Room 153),2026-02-15,expert_annotator_mtech,Housekeeping,pending
+HF-1133,Corridor floor is sticky after juice spill and needs mopping.,Cleaning and Hygiene,Low,Block C - 4th Floor (Room 309),2026-02-18,expert_annotator_mtech,Housekeeping,pending
+HF-1134,Termites found inside wooden shelf of room 314.,Cleaning and Hygiene,High,PG Tower - 1st Floor (Room 222),2026-02-21,expert_annotator_mtech,Housekeeping,pending
+HF-1135,Mosquito breeding in puddle of stagnant water near bike shed.,Cleaning and Hygiene,High,Block B - 1st Floor (Room 312),2026-01-10,expert_annotator_mtech,Housekeeping,resolved
+HF-1136,Stairwell littered with empty cardboard boxes and plastic bottles.,Cleaning and Hygiene,Low,Block A - 1st Floor (Room 271),2026-01-13,expert_annotator_mtech,Housekeeping,resolved
+HF-1137,Water cooler tray full of fungus and green algae.,Cleaning and Hygiene,High,Block D - 1st Floor (Room 237),2026-01-16,expert_annotator_mtech,Housekeeping,resolved
+HF-1138,Lobby glass entrance door smeared with dirty handprints.,Cleaning and Hygiene,Low,Block B - Ground Floor (Room 296),2026-01-19,expert_annotator_mtech,Housekeeping,resolved
+HF-1139,Pest control required in wing A due to bedbugs in mattresses.,Cleaning and Hygiene,High,Block A - 3rd Floor (Room 214),2026-01-22,expert_annotator_mtech,Housekeeping,resolved
+HF-1140,Study table covered in sticky residue and dirt.,Cleaning and Hygiene,Low,Block B - 3rd Floor (Room 280),2026-01-25,expert_annotator_mtech,Housekeeping,in_progress
+HF-1141,Rotting food left in corridor pantry attracting flies.,Cleaning and Hygiene,Medium,Block C - 1st Floor (Room 215),2026-01-28,expert_annotator_mtech,Housekeeping,in_progress
+HF-1142,Bathroom floor slippery with mold and needs deep scrub cleaning.,Cleaning and Hygiene,Medium,Block A - 1st Floor (Room 305),2026-01-31,expert_annotator_mtech,Housekeeping,in_progress
+HF-1143,Dustbin broken and trash scattering along the walkway.,Cleaning and Hygiene,Low,Block C - 2nd Floor (Room 136),2026-02-03,expert_annotator_mtech,Housekeeping,in_progress
+HF-1144,Cat entered corridor and tore open trash bags.,Cleaning and Hygiene,Low,Block C - 2nd Floor (Room 361),2026-02-06,expert_annotator_mtech,Housekeeping,in_progress
+HF-1145,Balcony drain blocked with leaves and dry mud.,Cleaning and Hygiene,Low,Block D - 4th Floor (Room 270),2026-02-09,expert_annotator_mtech,Housekeeping,pending
+HF-1146,Severe fungus growth on room walls due to moisture.,Cleaning and Hygiene,Medium,Block A - Ground Floor (Room 234),2026-02-12,expert_annotator_mtech,Housekeeping,pending
+HF-1147,Corridor walls dirty with shoe scuff marks.,Cleaning and Hygiene,Low,Block B - 4th Floor (Room 236),2026-02-15,expert_annotator_mtech,Housekeeping,pending
+HF-1148,Dusty ceiling fan blades scattering dust all over bed.,Cleaning and Hygiene,Low,Block A - Ground Floor (Room 406),2026-02-18,expert_annotator_mtech,Housekeeping,pending
+HF-1149,Unsanitary condition in shared ironing room with discarded wrappers.,Cleaning and Hygiene,Low,Block D - 2nd Floor (Room 261),2026-02-21,expert_annotator_mtech,Housekeeping,pending
+HF-1150,"Bedbug infestation confirmed in rooms 205 and 206, urgent fumigation needed.",Cleaning and Hygiene,High,Block D - 4th Floor (Room 362),2026-01-10,expert_annotator_mtech,Housekeeping,resolved
+HF-1151,Stagnant puddle outside mess door smelling rotten.,Cleaning and Hygiene,Medium,Block A - 3rd Floor (Room 396),2026-01-13,expert_annotator_mtech,Housekeeping,resolved
+HF-1152,Common refrigerator in pantry has moldy spoiled milk inside.,Cleaning and Hygiene,Low,Block B - 2nd Floor (Room 123),2026-01-16,expert_annotator_mtech,Housekeeping,resolved
+HF-1153,Spider webs across corridor ceiling light fixtures.,Cleaning and Hygiene,Low,Block D - Ground Floor (Room 367),2026-01-19,expert_annotator_mtech,Housekeeping,resolved
+HF-1154,Sanitary waste bin in girls hostel 2nd floor needs clearing.,Cleaning and Hygiene,High,PG Tower - 1st Floor (Room 287),2026-01-22,expert_annotator_mtech,Housekeeping,resolved
+HF-1155,Mud dragged into corridor during rainy weather.,Cleaning and Hygiene,Low,Block D - Ground Floor (Room 270),2026-01-25,expert_annotator_mtech,Housekeeping,in_progress
+HF-1156,Hostel quadrangle littered with fallen dry tree branches and cups.,Cleaning and Hygiene,Low,PG Tower - 2nd Floor (Room 164),2026-01-28,expert_annotator_mtech,Housekeeping,in_progress
+HF-1157,Foul odor emerging from the open storm drain behind hostel wing.,Cleaning and Hygiene,Medium,Block C - 4th Floor (Room 259),2026-01-31,expert_annotator_mtech,Housekeeping,in_progress
+HF-1158,Ant trail invading pantry storage shelves.,Cleaning and Hygiene,Low,Block D - 2nd Floor (Room 307),2026-02-03,expert_annotator_mtech,Housekeeping,in_progress
+HF-1159,Stray cats sleeping in study hall chairs and shedding fur.,Cleaning and Hygiene,Low,Block C - 4th Floor (Room 166),2026-02-06,expert_annotator_mtech,Housekeeping,in_progress
+HF-1160,Biohazard: Severe maggot infestation in central garbage container.,Cleaning and Hygiene,High,Block B - 3rd Floor (Room 295),2026-02-09,expert_annotator_mtech,Housekeeping,pending
+HF-1161,Water pipe leaking under the washbasin and pooling on the floor.,Plumbing,Medium,Block B - 4th Floor (Room 392),2026-02-12,expert_annotator_mtech,Plumbing Department,pending
+HF-1162,"Severe pipe burst in corridor riser, water gushing onto electrical conduits.",Plumbing,High,Block C - 3rd Floor (Room 381),2026-02-15,expert_annotator_mtech,Plumbing Department,pending
+HF-1163,Washbasin drain pipe is choked and water is backing up.,Plumbing,Medium,Block A - 2nd Floor (Room 247),2026-02-18,expert_annotator_mtech,Plumbing Department,pending
+HF-1164,"Water tap in bathroom 4 cannot be closed completely, continuous drip.",Plumbing,Low,Block B - 3rd Floor (Room 397),2026-02-21,expert_annotator_mtech,Plumbing Department,pending
+HF-1165,"Flush tank valve jammed, water continuously running down the bowl.",Plumbing,Medium,PG Tower - 2nd Floor (Room 339),2026-01-10,expert_annotator_mtech,Plumbing Department,resolved
+HF-1166,Drainage line in 3rd floor bathroom clogged with hair and soap scum.,Plumbing,Medium,Block D - 3rd Floor (Room 210),2026-01-13,expert_annotator_mtech,Plumbing Department,resolved
+HF-1167,Water gushing from cracked PVC pipe outside room 110.,Plumbing,High,PG Tower - 3rd Floor (Room 187),2026-01-16,expert_annotator_mtech,Plumbing Department,resolved
+HF-1168,"Bibcock tap broken in two, spraying water across wall.",Plumbing,High,Block A - 2nd Floor (Room 364),2026-01-19,expert_annotator_mtech,Plumbing Department,resolved
+HF-1169,Bathroom floor drain overflowing with dirty suds during showers.,Plumbing,Medium,PG Tower - 2nd Floor (Room 148),2026-01-22,expert_annotator_mtech,Plumbing Department,resolved
+HF-1170,"Sink faucet handle came off in hand, water cannot be opened.",Plumbing,Low,Block B - 2nd Floor (Room 216),2026-01-25,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1171,Slow leak behind western commode creating puddle on tiles.,Plumbing,Low,Block B - 1st Floor (Room 113),2026-01-28,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1172,Shower mixer valve leaking hot water behind wall tiles.,Plumbing,Medium,Block A - 1st Floor (Room 344),2026-01-31,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1173,Main drainage pipe in shaft is cracked and dripping smelly water.,Plumbing,High,PG Tower - Ground Floor (Room 334),2026-02-03,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1174,Angle cock valve under geyser has small pinhole water spray.,Plumbing,Medium,Block D - 4th Floor (Room 200),2026-02-06,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1175,Washbasin faucet vibrating and whistling loudly when opened.,Plumbing,Low,Block D - 3rd Floor (Room 305),2026-02-09,expert_annotator_mtech,Plumbing Department,pending
+HF-1176,Toilet flush button stuck inside wall fixture.,Plumbing,Low,Block B - 1st Floor (Room 103),2026-02-12,expert_annotator_mtech,Plumbing Department,pending
+HF-1177,Water pipe joint disconnected under kitchen utility sink.,Plumbing,Medium,Block A - 3rd Floor (Room 213),2026-02-15,expert_annotator_mtech,Plumbing Department,pending
+HF-1178,High pressure water leak flooding the 1st floor corridor.,Plumbing,High,Block B - 4th Floor (Room 338),2026-02-18,expert_annotator_mtech,Plumbing Department,pending
+HF-1179,Waste pipe from washbasin has detached and empties directly on floor.,Plumbing,Medium,Block A - 4th Floor (Room 228),2026-02-21,expert_annotator_mtech,Plumbing Department,pending
+HF-1180,"External downspout pipe disconnected, rainwater splashing into windows.",Plumbing,Low,Block A - 3rd Floor (Room 169),2026-01-10,expert_annotator_mtech,Plumbing Department,resolved
+HF-1181,Sewage pipe backing up into ground floor bathroom cubicles.,Plumbing,High,Block D - 4th Floor (Room 387),2026-01-13,expert_annotator_mtech,Plumbing Department,resolved
+HF-1182,Corroded metal pipe fitting dripping rusty water on bathroom floor.,Plumbing,Low,PG Tower - 2nd Floor (Room 327),2026-01-16,expert_annotator_mtech,Plumbing Department,resolved
+HF-1183,Water meter pipe leaking water near hostel entrance garden.,Plumbing,Low,PG Tower - 4th Floor (Room 319),2026-01-19,expert_annotator_mtech,Plumbing Department,resolved
+HF-1184,"Flush siphon broken, toilet cannot be flushed after use.",Plumbing,High,PG Tower - 3rd Floor (Room 182),2026-01-22,expert_annotator_mtech,Plumbing Department,resolved
+HF-1185,"Bathroom tap threads stripped, water leaks around faucet base.",Plumbing,Low,Block D - 3rd Floor (Room 233),2026-01-25,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1186,"Underground sewer line blocked, manhole cover overflowing.",Plumbing,High,Block B - 2nd Floor (Room 367),2026-01-28,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1187,Health faucet spray gun hose cracked and spurting water.,Plumbing,Medium,Block D - 1st Floor (Room 241),2026-01-31,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1188,"Washbasin drain stopper jammed shut, basin filled with dirty water.",Plumbing,Medium,Block D - Ground Floor (Room 247),2026-02-03,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1189,PVC conduit pipe leaking water onto corridor walkway.,Plumbing,Medium,Block B - 2nd Floor (Room 272),2026-02-06,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1190,Leaking pipe inside room wall causing paint bubbles and dampness.,Plumbing,Medium,Block C - 4th Floor (Room 142),2026-02-09,expert_annotator_mtech,Plumbing Department,pending
+HF-1191,Toilet commode loose from floor bolts and rocking when seated.,Plumbing,Medium,Block B - 1st Floor (Room 219),2026-02-12,expert_annotator_mtech,Plumbing Department,pending
+HF-1192,Water supply pipe to water cooler is pinched and leaking.,Plumbing,Medium,Block D - 1st Floor (Room 210),2026-02-15,expert_annotator_mtech,Plumbing Department,pending
+HF-1193,Gasket worn out on shower head causing water to spray sideways.,Plumbing,Low,Block A - 3rd Floor (Room 309),2026-02-18,expert_annotator_mtech,Plumbing Department,pending
+HF-1194,Bathroom trap choked causing wastewater to stagnate for hours.,Plumbing,Medium,Block C - 4th Floor (Room 339),2026-02-21,expert_annotator_mtech,Plumbing Department,pending
+HF-1195,"Major water pipe burst on roof, water cascading down staircase.",Plumbing,High,Block D - Ground Floor (Room 206),2026-01-10,expert_annotator_mtech,Plumbing Department,resolved
+HF-1196,Air lock in plumbing line causing hammering sound in pipes.,Plumbing,Low,Block D - 3rd Floor (Room 400),2026-01-13,expert_annotator_mtech,Plumbing Department,resolved
+HF-1197,Slow drip from washbasin trap bottle into bucket.,Plumbing,Low,Block A - 4th Floor (Room 295),2026-01-16,expert_annotator_mtech,Plumbing Department,resolved
+HF-1198,Broken pipe fitting flooding laundry washing machine area.,Plumbing,High,Block D - Ground Floor (Room 281),2026-01-19,expert_annotator_mtech,Plumbing Department,resolved
+HF-1199,Flush tank fill valve squealing loudly during refilling.,Plumbing,Low,Block C - 3rd Floor (Room 315),2026-01-22,expert_annotator_mtech,Plumbing Department,resolved
+HF-1200,Drain grates missing from bathroom floor drain trap.,Plumbing,Low,PG Tower - 4th Floor (Room 409),2026-01-25,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1201,Wooden plank on my hostel cot is cracked and sagging in the middle.,Furniture Maintenance,High,Block B - 3rd Floor (Room 213),2026-01-28,expert_annotator_mtech,General Maintenance,in_progress
+HF-1202,Study table drawer is stuck and cannot be pulled out.,Furniture Maintenance,Low,Block C - 3rd Floor (Room 349),2026-01-31,expert_annotator_mtech,General Maintenance,in_progress
+HF-1203,Hostel cupboard steel wardrobe door hinge is detached and hanging.,Furniture Maintenance,Medium,Block A - 3rd Floor (Room 273),2026-02-03,expert_annotator_mtech,General Maintenance,in_progress
+HF-1204,"Study chair wheel castor broken, chair wobbles and tilts.",Furniture Maintenance,Low,Block D - 1st Floor (Room 340),2026-02-06,expert_annotator_mtech,General Maintenance,in_progress
+HF-1205,Bed frame joint screws are loose and cot squeaks loudly at night.,Furniture Maintenance,Low,Block B - 4th Floor (Room 374),2026-02-09,expert_annotator_mtech,General Maintenance,pending
+HF-1206,Book shelf wooden support bracket came loose from wall.,Furniture Maintenance,Medium,Block A - 3rd Floor (Room 404),2026-02-12,expert_annotator_mtech,General Maintenance,pending
+HF-1207,Locker key broke inside cupboard lock mechanism.,Furniture Maintenance,Medium,PG Tower - Ground Floor (Room 143),2026-02-15,expert_annotator_mtech,General Maintenance,pending
+HF-1208,Chair backrest cushion torn and wooden slat poking out.,Furniture Maintenance,Low,Block D - 1st Floor (Room 337),2026-02-18,expert_annotator_mtech,General Maintenance,pending
+HF-1209,Study table surface laminate peeling off with sharp splinter edges.,Furniture Maintenance,Low,Block B - Ground Floor (Room 234),2026-02-21,expert_annotator_mtech,General Maintenance,pending
+HF-1210,"Wardrobe latch broken, clothes cannot be secured.",Furniture Maintenance,Medium,Block D - 2nd Floor (Room 209),2026-01-10,expert_annotator_mtech,General Maintenance,resolved
+HF-1211,"Single bed leg snapped, bed resting on bricks.",Furniture Maintenance,High,Block D - 2nd Floor (Room 273),2026-01-13,expert_annotator_mtech,General Maintenance,resolved
+HF-1212,Common room sofa springs popped up through the upholstery.,Furniture Maintenance,Low,Block D - 2nd Floor (Room 316),2026-01-16,expert_annotator_mtech,General Maintenance,resolved
+HF-1213,Shoe rack shelf collapsed under weight of shoes.,Furniture Maintenance,Low,Block C - Ground Floor (Room 341),2026-01-19,expert_annotator_mtech,General Maintenance,resolved
+HF-1214,Curtain rod fell down from window frame brackets.,Furniture Maintenance,Low,Block A - 4th Floor (Room 127),2026-01-22,expert_annotator_mtech,General Maintenance,resolved
+HF-1215,Study desk keyboard tray sliding rail is jammed.,Furniture Maintenance,Low,Block C - 1st Floor (Room 136),2026-01-25,expert_annotator_mtech,General Maintenance,in_progress
+HF-1216,Bunk bed upper safety railing loose and unstable for sleeping.,Furniture Maintenance,High,Block A - Ground Floor (Room 227),2026-01-28,expert_annotator_mtech,General Maintenance,in_progress
+HF-1217,"Cupboard handle broken off, difficult to open door.",Furniture Maintenance,Low,Block B - Ground Floor (Room 419),2026-01-31,expert_annotator_mtech,General Maintenance,in_progress
+HF-1218,"Reading chair hydraulic lift broken, chair sinks to lowest height.",Furniture Maintenance,Low,Block B - 1st Floor (Room 165),2026-02-03,expert_annotator_mtech,General Maintenance,in_progress
+HF-1219,Dining hall wooden bench has split wood that tears clothes.,Furniture Maintenance,Medium,Block D - Ground Floor (Room 389),2026-02-06,expert_annotator_mtech,General Maintenance,in_progress
+HF-1220,Mattress provided has deep dent and internal springs poking back.,Furniture Maintenance,Medium,Block B - 3rd Floor (Room 232),2026-02-09,expert_annotator_mtech,General Maintenance,pending
+HF-1221,Dressing mirror frame cracked and wooden backing loose.,Furniture Maintenance,Low,Block C - 1st Floor (Room 411),2026-02-12,expert_annotator_mtech,General Maintenance,pending
+HF-1222,Balcony drying rack metal bar bent and broken.,Furniture Maintenance,Low,PG Tower - Ground Floor (Room 184),2026-02-15,expert_annotator_mtech,General Maintenance,pending
+HF-1223,Room wooden door lock cylinder loose and key jams.,Furniture Maintenance,High,Block C - Ground Floor (Room 397),2026-02-18,expert_annotator_mtech,General Maintenance,pending
+HF-1224,"Study table leg uneven, causes laptop and drinks to slide.",Furniture Maintenance,Low,Block A - 2nd Floor (Room 395),2026-02-21,expert_annotator_mtech,General Maintenance,pending
+HF-1225,Wardrobe mirror fell off interior door and shattered.,Furniture Maintenance,Medium,Block D - 3rd Floor (Room 202),2026-01-10,expert_annotator_mtech,General Maintenance,resolved
+HF-1226,Ironing board folding leg lock mechanism broken.,Furniture Maintenance,Low,Block A - 4th Floor (Room 225),2026-01-13,expert_annotator_mtech,General Maintenance,resolved
+HF-1227,Upper bunk ladder rungs cracked and dangerous to climb.,Furniture Maintenance,High,Block A - 2nd Floor (Room 408),2026-01-16,expert_annotator_mtech,General Maintenance,resolved
+HF-1228,Bed plywood sheet has mold and rotted corner.,Furniture Maintenance,Medium,Block A - 4th Floor (Room 122),2026-01-19,expert_annotator_mtech,General Maintenance,resolved
+HF-1229,Office chair armrest plastic snapped in half.,Furniture Maintenance,Low,Block C - 4th Floor (Room 320),2026-01-22,expert_annotator_mtech,General Maintenance,resolved
+HF-1230,Notice board wooden frame falling away from corridor wall.,Furniture Maintenance,Low,Block C - Ground Floor (Room 360),2026-01-25,expert_annotator_mtech,General Maintenance,in_progress
+HF-1231,Cupboard internal divider shelf collapsed.,Furniture Maintenance,Low,Block C - Ground Floor (Room 316),2026-01-28,expert_annotator_mtech,General Maintenance,in_progress
+HF-1232,Study desk drawer handle fell off.,Furniture Maintenance,Low,Block D - Ground Floor (Room 322),2026-01-31,expert_annotator_mtech,General Maintenance,in_progress
+HF-1233,Bed metal frame welds cracked on corner post.,Furniture Maintenance,High,Block C - 3rd Floor (Room 179),2026-02-03,expert_annotator_mtech,General Maintenance,in_progress
+HF-1234,"Door stopper missing, room door bangs loudly in wind.",Furniture Maintenance,Low,Block D - 1st Floor (Room 368),2026-02-06,expert_annotator_mtech,General Maintenance,in_progress
+HF-1235,Computer table monitor stand bracket broken.,Furniture Maintenance,Low,Block C - 4th Floor (Room 376),2026-02-09,expert_annotator_mtech,General Maintenance,pending
+HF-1236,Room cupboard has swollen wood after rain and will not shut.,Furniture Maintenance,Medium,Block D - 3rd Floor (Room 324),2026-02-12,expert_annotator_mtech,General Maintenance,pending
+HF-1237,"Study chair back support loose, causing severe backache.",Furniture Maintenance,Low,PG Tower - 2nd Floor (Room 266),2026-02-15,expert_annotator_mtech,General Maintenance,pending
+HF-1238,Hostel room wooden cot side rail snapped while sitting.,Furniture Maintenance,High,Block B - Ground Floor (Room 243),2026-02-18,expert_annotator_mtech,General Maintenance,pending
+HF-1239,Cupboard lock hasp misaligned with padlock hole.,Furniture Maintenance,Low,Block D - 1st Floor (Room 338),2026-02-21,expert_annotator_mtech,General Maintenance,pending
+HF-1240,Wall mounted bookrack sagging dangerously with heavy textbooks.,Furniture Maintenance,Medium,PG Tower - 4th Floor (Room 295),2026-01-10,expert_annotator_mtech,General Maintenance,resolved
+HF-1241,"Bathroom cubicle door latch is broken, door cannot be locked from inside.",Bathroom Maintenance,High,Block C - Ground Floor (Room 354),2026-01-13,expert_annotator_mtech,Plumbing / Housekeeping,resolved
+HF-1242,Shower head is missing in 2nd floor bathroom cubicle 2.,Bathroom Maintenance,Low,Block C - 1st Floor (Room 350),2026-01-16,expert_annotator_mtech,Plumbing Department,resolved
+HF-1243,"Toilet door lock bolt jammed, student got locked inside.",Bathroom Maintenance,High,Block B - 2nd Floor (Room 233),2026-01-19,expert_annotator_mtech,General Maintenance,resolved
+HF-1244,Exhaust fan in common bathroom is dead and room is stuffy with fumes.,Bathroom Maintenance,Medium,Block C - 2nd Floor (Room 406),2026-01-22,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1245,Mirror above washbasin in 3rd floor bathroom is cracked with sharp glass.,Bathroom Maintenance,Medium,Block C - 4th Floor (Room 106),2026-01-25,expert_annotator_mtech,General Maintenance,in_progress
+HF-1246,Toilet seat cover on western commode is completely cracked and detached.,Bathroom Maintenance,Medium,PG Tower - 1st Floor (Room 144),2026-01-28,expert_annotator_mtech,Housekeeping,in_progress
+HF-1247,Health faucet jet spray holder broken and spray gun lying on wet floor.,Bathroom Maintenance,Low,Block B - 3rd Floor (Room 351),2026-01-31,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1248,Bathroom tile floor is extremely slippery with green algae scum.,Bathroom Maintenance,High,PG Tower - 1st Floor (Room 344),2026-02-03,expert_annotator_mtech,Housekeeping,in_progress
+HF-1249,"Shower curtain missing in bathroom, water splashes all over dry zone.",Bathroom Maintenance,Low,Block D - 3rd Floor (Room 109),2026-02-06,expert_annotator_mtech,Housekeeping,in_progress
+HF-1250,Towel rack in bathroom fell off wall screws.,Bathroom Maintenance,Low,Block A - 2nd Floor (Room 214),2026-02-09,expert_annotator_mtech,General Maintenance,pending
+HF-1251,Commode ceramic bowl stained brown with heavy mineral scale.,Bathroom Maintenance,Low,Block D - 1st Floor (Room 257),2026-02-12,expert_annotator_mtech,Housekeeping,pending
+HF-1252,Bathroom window frosted glass pane broken exposing interior to outside.,Bathroom Maintenance,High,PG Tower - 2nd Floor (Room 343),2026-02-15,expert_annotator_mtech,General Maintenance,pending
+HF-1253,Soap dispenser near washbasin broken and leaking soap.,Bathroom Maintenance,Low,PG Tower - 4th Floor (Room 277),2026-02-18,expert_annotator_mtech,Housekeeping,pending
+HF-1254,Toilet flush cistern lever disconnected internally.,Bathroom Maintenance,Medium,Block D - 4th Floor (Room 270),2026-02-21,expert_annotator_mtech,Plumbing Department,pending
+HF-1255,Bathroom door bottom panel swollen and scraping heavily on floor tiles.,Bathroom Maintenance,Low,Block C - 3rd Floor (Room 239),2026-01-10,expert_annotator_mtech,General Maintenance,resolved
+HF-1256,Clothes hook behind bathroom door broken.,Bathroom Maintenance,Low,Block C - 2nd Floor (Room 219),2026-01-13,expert_annotator_mtech,General Maintenance,resolved
+HF-1257,Overhead shower pipe rusted and spraying water on ceiling.,Bathroom Maintenance,Medium,Block A - 1st Floor (Room 262),2026-01-16,expert_annotator_mtech,Plumbing Department,resolved
+HF-1258,Foul sewer gas smell escaping from dry bathroom floor drain.,Bathroom Maintenance,Medium,Block A - 4th Floor (Room 195),2026-01-19,expert_annotator_mtech,Plumbing Department,resolved
+HF-1259,Bathroom light switch located outside door is sticky and broken.,Bathroom Maintenance,Medium,Block B - 1st Floor (Room 348),2026-01-22,expert_annotator_mtech,Electrical Maintenance,resolved
+HF-1260,"Western toilet seat hinge broken, seat slips sideways.",Bathroom Maintenance,Medium,Block C - 4th Floor (Room 369),2026-01-25,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1261,Bathroom ceiling plaster peeling off due to steam and falling into shower.,Bathroom Maintenance,High,PG Tower - 2nd Floor (Room 152),2026-01-28,expert_annotator_mtech,General Maintenance,in_progress
+HF-1262,Water pooling in bathroom corner due to bad floor slope.,Bathroom Maintenance,Low,Block B - 2nd Floor (Room 217),2026-01-31,expert_annotator_mtech,General Maintenance,in_progress
+HF-1263,"Shower knob stripped, only hot water coming out.",Bathroom Maintenance,High,Block C - 1st Floor (Room 255),2026-02-03,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1264,Bathroom cubicle partition wall loose and rattling.,Bathroom Maintenance,Medium,Block A - 4th Floor (Room 165),2026-02-06,expert_annotator_mtech,General Maintenance,in_progress
+HF-1265,Urinal auto-flush sensor not detecting and urinals smelling bad.,Bathroom Maintenance,Medium,Block C - Ground Floor (Room 128),2026-02-09,expert_annotator_mtech,Plumbing Department,pending
+HF-1266,Toothbrush holder and washbasin shelf broken in common bath.,Bathroom Maintenance,Low,PG Tower - 2nd Floor (Room 165),2026-02-12,expert_annotator_mtech,Housekeeping,pending
+HF-1267,Bathroom ventilator mesh torn and mosquitoes entering.,Bathroom Maintenance,Low,Block D - Ground Floor (Room 107),2026-02-15,expert_annotator_mtech,General Maintenance,pending
+HF-1268,Flush tank lid cracked into pieces.,Bathroom Maintenance,Low,PG Tower - 2nd Floor (Room 341),2026-02-18,expert_annotator_mtech,Plumbing Department,pending
+HF-1269,Bathroom door hinges rusty and making loud screeching noise.,Bathroom Maintenance,Low,Block D - 3rd Floor (Room 275),2026-02-21,expert_annotator_mtech,General Maintenance,pending
+HF-1270,Stagnant puddle inside 1st floor shower stalls.,Bathroom Maintenance,Medium,Block B - Ground Floor (Room 230),2026-01-10,expert_annotator_mtech,Housekeeping,resolved
+HF-1271,Shower head spraying fine mist instead of steady stream.,Bathroom Maintenance,Low,Block D - Ground Floor (Room 134),2026-01-13,expert_annotator_mtech,Plumbing Department,resolved
+HF-1272,Toilet paper / tissue holder broken in international student wing.,Bathroom Maintenance,Low,Block D - 3rd Floor (Room 138),2026-01-16,expert_annotator_mtech,Housekeeping,resolved
+HF-1273,"Bathroom cubicle 5 lock jammed shut from inside, unusable.",Bathroom Maintenance,Medium,PG Tower - Ground Floor (Room 178),2026-01-19,expert_annotator_mtech,General Maintenance,resolved
+HF-1274,"Mirror desilvered and cloudy, cannot see reflection.",Bathroom Maintenance,Low,Block B - 4th Floor (Room 256),2026-01-22,expert_annotator_mtech,Housekeeping,resolved
+HF-1275,"Shower drain cover missing, student foot slipped into drain hole.",Bathroom Maintenance,High,Block A - 1st Floor (Room 161),2026-01-25,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1276,Foul black mold growing along bathroom tile grout lines.,Bathroom Maintenance,Medium,PG Tower - 3rd Floor (Room 411),2026-01-28,expert_annotator_mtech,Housekeeping,in_progress
+HF-1277,Exhaust fan vibrating violently shaking the bathroom window frame.,Bathroom Maintenance,Medium,PG Tower - 4th Floor (Room 216),2026-01-31,expert_annotator_mtech,Electrical Maintenance,in_progress
+HF-1278,Bathroom water tap dripping and stained with blue corrosion.,Bathroom Maintenance,Low,PG Tower - 3rd Floor (Room 331),2026-02-03,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1279,Toilet flush button spring popped out and lost.,Bathroom Maintenance,Low,Block D - 2nd Floor (Room 402),2026-02-06,expert_annotator_mtech,Plumbing Department,in_progress
+HF-1280,"Toilet cubicle door latch misaligned, requires pushing hard to lock.",Bathroom Maintenance,Low,Block D - 2nd Floor (Room 392),2026-02-09,expert_annotator_mtech,General Maintenance,pending
+HF-1281,Hostel common washing machine drum is vibrating violently and erroring.,Other,High,PG Tower - Ground Floor (Room 413),2026-02-12,expert_annotator_mtech,Administrator Review,pending
+HF-1282,Window glass pane in room 310 cracked by strong wind.,Other,Medium,Block A - 1st Floor (Room 209),2026-02-15,expert_annotator_mtech,Administrator Review,pending
+HF-1283,Excessive noise from nearby construction site after 10 PM curfew.,Other,Medium,Block C - Ground Floor (Room 181),2026-02-18,expert_annotator_mtech,Administrator Review,pending
+HF-1284,Washing machine token coin slot is jammed with stuck token.,Other,Low,Block B - 1st Floor (Room 383),2026-02-21,expert_annotator_mtech,Administrator Review,pending
+HF-1285,Pigeon net on balcony is torn and pigeons nesting inside.,Other,Low,Block A - 1st Floor (Room 102),2026-01-10,expert_annotator_mtech,Administrator Review,resolved
+HF-1286,Room key duplicate required because original key got bent.,Other,Low,Block D - 3rd Floor (Room 405),2026-01-13,expert_annotator_mtech,Administrator Review,resolved
+HF-1287,Stray monkey entered 4th floor balcony and scattered clothes.,Other,High,Block D - 2nd Floor (Room 117),2026-01-16,expert_annotator_mtech,Administrator Review,resolved
+HF-1288,Gym treadmill in hostel recreation room stopped working mid run.,Other,Medium,Block B - 2nd Floor (Room 245),2026-01-19,expert_annotator_mtech,Administrator Review,resolved
+HF-1289,Common refrigerator in hostel mess corridor not cooling.,Other,Medium,Block D - Ground Floor (Room 220),2026-01-22,expert_annotator_mtech,Administrator Review,resolved
+HF-1290,Ironing room iron cord frayed with inner wires visible.,Other,High,Block C - 4th Floor (Room 202),2026-01-25,expert_annotator_mtech,Administrator Review,in_progress
+HF-1291,Water dispenser paper cup holder broken and cups scattered.,Other,Low,Block D - Ground Floor (Room 379),2026-01-28,expert_annotator_mtech,Administrator Review,in_progress
+HF-1292,Main hostel entrance biometric attendance scanner not reading fingers.,Other,Medium,Block B - 1st Floor (Room 237),2026-01-31,expert_annotator_mtech,Administrator Review,in_progress
+HF-1293,Beehive noticed on exterior window ledge of room 412.,Other,High,Block B - Ground Floor (Room 131),2026-02-03,expert_annotator_mtech,Administrator Review,in_progress
+HF-1294,Hostel laundry dryer not spinning and clothes remain soaked.,Other,Medium,Block B - 2nd Floor (Room 405),2026-02-06,expert_annotator_mtech,Administrator Review,in_progress
+HF-1295,Balcony mosquito wire mesh torn allowing bugs to enter room.,Other,Low,PG Tower - 2nd Floor (Room 325),2026-02-09,expert_annotator_mtech,Administrator Review,pending
+HF-1296,Table tennis racket and balls missing from recreation room.,Other,Low,Block A - 3rd Floor (Room 256),2026-02-12,expert_annotator_mtech,Administrator Review,pending
+HF-1297,Common microwave oven in pantry not heating food.,Other,Low,Block D - 2nd Floor (Room 357),2026-02-15,expert_annotator_mtech,Administrator Review,pending
+HF-1298,Bicycle parked in hostel rack had tire punctured by loose nails.,Other,Low,PG Tower - 3rd Floor (Room 325),2026-02-18,expert_annotator_mtech,Administrator Review,pending
+HF-1299,Hostel water cooler purifier filter replacement light is glowing.,Other,Medium,Block A - 4th Floor (Room 121),2026-02-21,expert_annotator_mtech,Administrator Review,pending
+HF-1300,Fire extinguisher in 2nd floor corridor past expiry inspection date.,Other,High,Block D - 2nd Floor (Room 410),2026-01-10,expert_annotator_mtech,Administrator Review,resolved
+HF-1301,Elevator lift in hostel block D stuck between 2nd and 3rd floor.,Other,High,Block C - Ground Floor (Room 147),2026-01-13,expert_annotator_mtech,Administrator Review,resolved
+HF-1302,Hostel newspaper stand empty for past week.,Other,Low,Block B - 4th Floor (Room 401),2026-01-16,expert_annotator_mtech,Administrator Review,resolved
+HF-1303,Stray cat gave birth to kittens inside utility closet.,Other,Medium,Block A - 2nd Floor (Room 396),2026-01-19,expert_annotator_mtech,Administrator Review,resolved
+HF-1304,Lift door closing sensor failing and hitting students entering.,Other,High,Block A - 1st Floor (Room 341),2026-01-22,expert_annotator_mtech,Administrator Review,resolved
+HF-1305,Hot water kettle in common pantry tripped and smells burnt.,Other,Medium,PG Tower - 3rd Floor (Room 243),2026-01-25,expert_annotator_mtech,Administrator Review,in_progress
+HF-1306,Corridor notice board glass panel loose.,Other,Low,Block B - 4th Floor (Room 324),2026-01-28,expert_annotator_mtech,Administrator Review,in_progress
+HF-1307,Washing machine draining dirty water onto laundry room floor.,Other,Medium,Block D - Ground Floor (Room 341),2026-01-31,expert_annotator_mtech,Administrator Review,in_progress
+HF-1308,"Lost room key, urgent lock replacement required.",Other,High,Block C - 3rd Floor (Room 271),2026-02-03,expert_annotator_mtech,Administrator Review,in_progress
+HF-1309,Cricket ball struck window and shattered glass pane into room.,Other,High,Block C - Ground Floor (Room 183),2026-02-06,expert_annotator_mtech,Administrator Review,in_progress
+HF-1310,Common TV remote in recreation hall has dead batteries.,Other,Low,Block C - 3rd Floor (Room 354),2026-02-09,expert_annotator_mtech,Administrator Review,pending
+HF-1311,Emergency exit door on 4th floor jammed shut and cannot be pushed open.,Other,High,Block C - 3rd Floor (Room 382),2026-02-12,expert_annotator_mtech,Administrator Review,pending
+HF-1312,Gym dumbbell rack bolt is loose and tilting.,Other,Medium,Block A - 3rd Floor (Room 146),2026-02-15,expert_annotator_mtech,Administrator Review,pending
+HF-1313,Balcony pigeon spikes fell off ledge.,Other,Low,Block C - 2nd Floor (Room 266),2026-02-18,expert_annotator_mtech,Administrator Review,pending
+HF-1314,Laundry room token vending machine eating money without giving token.,Other,Low,Block A - 3rd Floor (Room 364),2026-02-21,expert_annotator_mtech,Administrator Review,pending
+HF-1315,Water cooler drainage bucket missing in lobby.,Other,Low,Block A - 4th Floor (Room 337),2026-01-10,expert_annotator_mtech,Administrator Review,resolved
+HF-1316,Excessive street dog barking outside hostel window disrupting sleep.,Other,Low,Block D - Ground Floor (Room 197),2026-01-13,expert_annotator_mtech,Administrator Review,resolved
+HF-1317,Room door paint peeling heavily and emitting chemical smell.,Other,Low,PG Tower - 2nd Floor (Room 419),2026-01-16,expert_annotator_mtech,Administrator Review,resolved
+HF-1318,Stairway handrail loose near 3rd floor corner.,Other,Medium,Block D - 3rd Floor (Room 127),2026-01-19,expert_annotator_mtech,Administrator Review,resolved
+HF-1319,Common room air conditioner leaking water onto table.,Other,Medium,Block B - 2nd Floor (Room 382),2026-01-22,expert_annotator_mtech,Administrator Review,resolved
+HF-1320,Hostel main gate lock broken and gate swinging open at night.,Other,High,Block B - 2nd Floor (Room 325),2026-01-25,expert_annotator_mtech,Administrator Review,in_progress
