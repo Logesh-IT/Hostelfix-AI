@@ -1,16 +1,22 @@
+<<<<<<< HEAD
+
 # HostelFix AI
+
 ### An NLP-Based Intelligent Hostel Maintenance Complaint Classification and Prioritization System
+
 **M.Tech AI/ML Mini-Project & Production Application**
 
 ---
 
 ## 1. Project Abstract
+
 In institutional student residential hostels, hundreds of maintenance grievances are filed weekly regarding water outages, electrical breakdowns, Wi-Fi failures, plumbing bursts, and sanitation issues. Traditional hostel grievance workflows rely on manual paper logbooks or static portals where administrators manually read, categorize, determine priority, and route issues to technicians—leading to triage bottlenecks and delays on critical emergencies.
 
 **HostelFix AI** solves this problem by integrating Natural Language Processing (NLP) and Machine Learning (ML) into an automated triage and workflow management platform:
-1. **Automated Category Classification:** Classifies complaints into 8 categories (*Water Supply, Electricity, Wi-Fi / Internet, Cleaning and Hygiene, Plumbing, Furniture Maintenance, Bathroom Maintenance, Other*).
-2. **Supervised Priority Prediction:** Evaluates complaint urgency into 3 SLA tiers (*High < 2h, Medium < 24h, Low < 72h*) based on disruption and severity features.
-3. **Deterministic Emergency Safety Override:** Uses a rule-based regex engine to flag hazards (*electrical sparks, burning smells, flooding, collapse, entrapment*) for immediate escalation.
+
+1. **Automated Category Classification:** Classifies complaints into 8 categories (_Water Supply, Electricity, Wi-Fi / Internet, Cleaning and Hygiene, Plumbing, Furniture Maintenance, Bathroom Maintenance, Other_).
+2. **Supervised Priority Prediction:** Evaluates complaint urgency into 3 SLA tiers (_High < 2h, Medium < 24h, Low < 72h_) based on disruption and severity features.
+3. **Deterministic Emergency Safety Override:** Uses a rule-based regex engine to flag hazards (_electrical sparks, burning smells, flooding, collapse, entrapment_) for immediate escalation.
 4. **Intelligent Department Routing:** Recommends and dispatches tickets to the appropriate maintenance team.
 5. **Duplicate Complaint Detection:** Employs TF-IDF Cosine Similarity to detect and warn if an identical issue has already been reported for that hostel block.
 6. **Multi-Role Portals:** Tailored interfaces for **Students** (submission, live NLP preview, status tracking, feedback), **Administrators** (ledger, analytics, human override, CSV export, model retraining), and **Maintenance Staff** (department work queue, progress updates, remarks).
@@ -20,22 +26,23 @@ In institutional student residential hostels, hundreds of maintenance grievances
 ## 2. Machine Learning Pipeline & Empirical Results
 
 ### Pipeline Architecture
-- **Text Preprocessing:** Lowercasing, contraction normalization, domain punctuation stripping, and filtered stopword removal that preserves critical negation terms (*no, not, without, cannot*) and urgency keywords.
+
+- **Text Preprocessing:** Lowercasing, contraction normalization, domain punctuation stripping, and filtered stopword removal that preserves critical negation terms (_no, not, without, cannot_) and urgency keywords.
 - **Feature Extraction:** Sublinear TF-IDF vectorization with $(1, 2)$ unigram and bigram n-grams.
 - **Model Training:** 5-Fold Stratified Cross-Validation on training partition (256 samples), evaluated on held-out unseen test split (64 samples).
 
 ### Empirical Algorithm Benchmark (Test Split)
 
-| Task | Algorithm | 5-Fold CV Macro F1 | Test Accuracy | Test Macro F1 | Status |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Category Classification** | Multinomial Naive Bayes | 0.6135 | 60.94% | 0.5807 | Evaluated |
-| | **Logistic Regression** | **0.6258** | **68.75%** | **0.6633** | **Selected Champion** |
-| | Linear Support Vector Machine | 0.6212 | 65.62% | 0.6308 | Evaluated |
-| **Priority Classification** | Multinomial Naive Bayes | 0.4507 | 43.75% | 0.4270 | Evaluated |
-| | **Logistic Regression** | **0.4978** | **45.31%** | **0.4421** | **Selected Champion** |
-| | Linear Support Vector Machine | 0.4835 | 43.75% | 0.4272 | Evaluated |
+| Task                        | Algorithm                     | 5-Fold CV Macro F1 | Test Accuracy | Test Macro F1 | Status                |
+| :-------------------------- | :---------------------------- | :----------------- | :------------ | :------------ | :-------------------- |
+| **Category Classification** | Multinomial Naive Bayes       | 0.6135             | 60.94%        | 0.5807        | Evaluated             |
+|                             | **Logistic Regression**       | **0.6258**         | **68.75%**    | **0.6633**    | **Selected Champion** |
+|                             | Linear Support Vector Machine | 0.6212             | 65.62%        | 0.6308        | Evaluated             |
+| **Priority Classification** | Multinomial Naive Bayes       | 0.4507             | 43.75%        | 0.4270        | Evaluated             |
+|                             | **Logistic Regression**       | **0.4978**         | **45.31%**    | **0.4421**    | **Selected Champion** |
+|                             | Linear Support Vector Machine | 0.4835             | 43.75%        | 0.4272        | Evaluated             |
 
-*Note:* Logistic Regression was selected as the champion model for both tasks due to superior cross-validated F1-scores, resilience to class imbalance, and well-calibrated probability distributions. Critical safety risks are further guarded by the Deterministic Safety Rule Engine.
+_Note:_ Logistic Regression was selected as the champion model for both tasks due to superior cross-validated F1-scores, resilience to class imbalance, and well-calibrated probability distributions. Critical safety risks are further guarded by the Deterministic Safety Rule Engine.
 
 ---
 
@@ -111,6 +118,7 @@ HostelFix-AI/
 ## 5. Execution & Verification
 
 ### Running the Full Application
+
 ```bash
 # Install dependencies
 npm install
@@ -120,12 +128,19 @@ npm run dev
 ```
 
 ### Running Machine Learning Training & Evaluation
+
 ```bash
 python3 ml_training/evaluate.py
 ```
 
 ### Running Automated Test Suite
+
 ```bash
 pytest tests/
 ```
-All 10 test cases pass verifying text preprocessing, safety rule triggers, and model predictions.
+
+# All 10 test cases pass verifying text preprocessing, safety rule triggers, and model predictions.
+
+# Hostelfix-AI
+
+> > > > > > > origin/main
