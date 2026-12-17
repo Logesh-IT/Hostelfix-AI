@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useAuth } from '../context/AuthContext';
 import { api } from '../services/api';
 import { MLPrediction } from '../types';
+import heroHostelImage from '../assets/images/hero_hostel_campus_1793879686894.jpg';
 import { 
   Building2, Sparkles, ShieldCheck, Wrench, GraduationCap, 
   ArrowRight, CheckCircle2, AlertTriangle, FileSpreadsheet, Activity
@@ -111,7 +112,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({
           {/* Right Image Column with fallback */}
           <div className="lg:col-span-5 relative min-h-[260px] lg:min-h-full bg-slate-100 border-t lg:border-t-0 lg:border-l border-slate-200 overflow-hidden">
             <img
-              src="/src/assets/images/hero_hostel_campus_1793879686894.jpg"
+              src={heroHostelImage}
               alt="University hostel residential campus quadrangle"
               className="w-full h-full object-cover"
               referrerPolicy="no-referrer"

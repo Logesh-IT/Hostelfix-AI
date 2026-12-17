@@ -8,7 +8,25 @@ const __dirname = path.dirname(__filename);
 
 const app = express();
 // The dev server and production applet MUST listen on port 3000 (nginx on 8080 proxies to 3000)
-const PORT = 3000;
+const PORT = Number(process.env.PORT || 3000);
+
+// Allow the Netlify-hosted frontend to call this persistent API service.
+const allowedOrigins = (process.env.FRONTEND_ORIGIN || '')
+  .split(',')
+  .map(origin => origin.trim())
+  .filter(Boolean);
+
+app.use((req: Request, res: Response, next) => {
+  const origin = req.headers.origin;
+  if (origin && (allowedOrigins.length === 0 || allowedOrigins.includes(origin))) {
+    res.setHeader('Access-Control-Allow-Origin', origin);
+    res.setHeader('Vary', 'Origin');
+  }
+  res.setHeader('Access-Control-Allow-Methods', 'GET,POST,PATCH,PUT,DELETE,OPTIONS');
+  res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization');
+  if (req.method === 'OPTIONS') return res.sendStatus(204);
+  next();
+});
 
 app.use(express.json({ limit: '15mb' }));
 
